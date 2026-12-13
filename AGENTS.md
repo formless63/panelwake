@@ -15,4 +15,4 @@ Track work in the panelwake area (prefix `pw`). Keep private task notes out of t
 Use original artwork and generic examples. Keep secrets, personal details and machine-specific paths out of tracked files.
 Enable the privacy check with `git config core.hooksPath .githooks`.
 
-Check the current diff, preserve concurrent work and stage explicit paths. Run `bun scripts/build.ts --check` after generation and review the result. Report skipped checks.
+Run `bun scripts/build.ts --check` after generation and review the result.

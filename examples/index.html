@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Workspace · Panelwake</title>
+  <link rel="stylesheet" href="workspace.css">
+  <link rel="stylesheet" href="../full/paragon-relay.css">
+  <link rel="stylesheet" href="../full/orbit-cathedral.css">
+  <link rel="stylesheet" href="../full/blacksite-fm.css">
+  <link rel="stylesheet" href="../full/starboard-47.css">
+  <link rel="stylesheet" href="../full/periapsis-burn.css">
+  <link rel="stylesheet" href="../full/xeno-visor.css">
+  <link rel="stylesheet" href="../full/gilded-cortex.css">
+  <link rel="stylesheet" href="../full/abyssal-deco.css">
+  <link rel="stylesheet" href="../full/phase-chamber.css">
+  <link rel="stylesheet" href="../full/shrine-circuit.css">
+  <link rel="stylesheet" href="../full/iron-uplink.css">
+  <script src="workspace.js" defer></script>
+</head>
+<body data-theme="paragon-relay" class="dark" data-slot="sidebar-inset">
+  <header>
+    <div class="bar wrap">
+      <a id="gallery" href="../index.html" aria-label="Back to Panelwake gallery">
+        <svg viewBox="0 0 36 36" fill="currentColor" aria-hidden="true">
+          <path d="M2 6h23L15 16H2zM2 19h15L32 4v10L16 30H2l8-8H2z"/>
+          <path d="M21 30l11-11v11z" fill="var(--foreground)"/>
+        </svg>
+        Panelwake
+      </a>
+      <nav aria-label="Workspace">
+        <a data-page="overview" data-slot="tabs-trigger" data-icon="overview" href="?page=overview">Overview</a>
+        <a data-page="projects" data-slot="tabs-trigger" data-icon="projects" href="?page=projects">Projects</a>
+        <a data-page="settings" data-slot="tabs-trigger" data-icon="settings" href="?page=settings">Settings</a>
+      </nav>
+      <div class="tools">
+        <select id="theme" aria-label="Theme">
+          <option value="paragon-relay">Paragon Relay</option>
+          <option value="orbit-cathedral">Orbit Cathedral</option>
+          <option value="blacksite-fm">Blacksite FM</option>
+          <option value="starboard-47">Starboard 47</option>
+          <option value="periapsis-burn">Periapsis Burn</option>
+          <option value="xeno-visor">Xeno Visor</option>
+          <option value="gilded-cortex">Gilded Cortex</option>
+          <option value="abyssal-deco">Abyssal Deco</option>
+          <option value="phase-chamber">Phase Chamber</option>
+          <option value="shrine-circuit">Shrine Circuit</option>
+          <option value="iron-uplink">Iron Uplink</option>
+        </select>
+        <button id="mode" aria-label="Toggle color mode"></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="heading" data-slot="page-header">
+      <div><span class="eyebrow" id="workspace"></span><h1 id="title" tabindex="-1"></h1></div>
+      <div id="ranges" role="group" aria-label="Reporting period">
+        <button data-slot="tabs-trigger">7 days</button>
+        <button data-slot="tabs-trigger">30 days</button>
+        <button data-slot="tabs-trigger">90 days</button>
+      </div>
+      <div id="board-tools" class="tools" hidden>
+        <input id="search" type="search" placeholder="Find a project" aria-label="Find a project">
+        <button data-icon="add" id="new-project" data-slot="button" data-variant="default">New project</button>
+      </div>
+    </div>
+    <section id="overview" aria-label="Overview">
+      <div class="pair">
+        <article class="report" data-slot="card">
+          <div class="row"><h2 data-slot="card-title">Completed tasks</h2><span class="eyebrow">Daily</span></div>
+          <div class="metric"><strong id="total"></strong><span id="change"></span></div>
+          <svg id="chart" viewBox="0 0 640 200" preserveAspectRatio="none" role="img" aria-label="Daily completed tasks">
+            <defs>
+              <linearGradient id="wash" x2="0" y2="1">
+                <stop stop-color="var(--chart-1)" stop-opacity=".42"/>
+                <stop offset="1" stop-color="var(--chart-1)" stop-opacity=".02"/>
+              </linearGradient>
+            </defs>
+            <path class="grid" d="M0 5h640M0 52h640M0 99h640M0 146h640M0 193h640"/>
+            <path id="area" fill="url(#wash)"/>
+            <path id="previous" class="curve"/>
+            <path id="current" class="curve"/>
+            <circle id="point" r="5" stroke="var(--card)" stroke-width="2" fill="var(--chart-1-ink)"/>
+          </svg>
+          <div class="row" id="ticks" aria-hidden="true"></div>
+          <div class="legend"><span>Current period</span><span id="comparison">Previous period</span></div>
+        </article>
+        <article class="feature" data-slot="card">
+          <div class="row"><h2 data-slot="card-title">Portfolio</h2><span class="count" id="project-count"></span></div>
+          <div class="art" data-slot="theme-art" aria-hidden="true"></div>
+          <div class="row"><strong id="completion"></strong><a class="link" data-page="projects" href="?page=projects">View projects →</a></div>
+          <div id="distribution" aria-hidden="true"></div>
+          <div id="summary"></div>
+        </article>
+      </div>
+      <div class="subheading row"><h2>In progress</h2><a class="link" data-page="projects" href="?page=projects">Open board →</a></div>
+      <div class="columns" id="active"></div>
+    </section>
+    <section id="projects" aria-label="Project board" hidden>
+      <div id="board" class="columns"></div>
+      <p id="matches" class="small" role="status"></p>
+    </section>
+    <section id="settings" class="pair" aria-label="Workspace settings" hidden>
+      <form id="preferences" data-slot="card">
+        <h2 data-slot="card-title">Workspace preferences</h2>
+        <label>Workspace name<input name="workspace" required maxlength="30" pattern=".*\S.*"></label>
+        <label>Default reporting period
+          <select name="range"><option value="7">7 days</option><option value="30">30 days</option><option value="90">90 days</option></select>
+        </label>
+        <label class="switch"><input name="compare" type="checkbox" role="switch">Show previous period on the chart</label>
+        <label class="switch"><input name="compact" type="checkbox" role="switch">Compact project cards</label>
+        <div class="row actions">
+          <button id="restore" type="button">Restore defaults</button>
+          <button data-icon="check" data-slot="button" data-variant="default">Save changes</button>
+        </div>
+        <p id="saved" role="status" class="small"></p>
+      </form>
+      <article data-slot="card" class="feature sample">
+        <div class="row"><h2 data-slot="card-title">Appearance</h2><span class="count" id="mode-name"></span></div>
+        <div class="art" data-slot="theme-art" aria-hidden="true"></div>
+        <h3 id="theme-name"></h3>
+        <div class="swatches" aria-hidden="true"></div>
+        <a id="theme-link" class="link" href="../index.html">Get theme CSS →</a>
+      </article>
+    </section>
+    <footer class="row"><a href="../index.html" id="back">← Theme gallery</a><span id="session"></span></footer>
+  </main>
+  <dialog id="editor" aria-labelledby="dialog-title">
+    <form id="project">
+      <div class="row"><h2 id="dialog-title"></h2><button type="button" id="cancel" data-icon="close" aria-label="Close"></button></div>
+      <label>Project name<input name="name" maxlength="50" required pattern=".*\S.*"></label>
+      <label>Category<input name="category" maxlength="25" required pattern=".*\S.*"></label>
+      <label>Stage<select name="stage"><option>Planned</option><option>In progress</option><option>Complete</option></select></label>
+      <label>Progress (%)<input name="progress" type="number" min="0" max="100" required></label>
+      <div class="row actions">
+        <button type="button" id="delete" data-slot="button" data-variant="destructive">Remove</button>
+        <button id="submit" data-slot="button" data-variant="default">Save project</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

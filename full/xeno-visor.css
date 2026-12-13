@@ -1,0 +1,216 @@
+[data-theme='xeno-visor'] {
+  --background: oklch(0.956 0.019 221);
+  --foreground: oklch(0.209 0.032 201);
+  --card: oklch(0.992 0.006 221);
+  --card-foreground: oklch(0.209 0.032 201);
+  --popover: oklch(0.998 0.002 221);
+  --popover-foreground: oklch(0.209 0.032 201);
+  --primary: oklch(0.444 0.119 196);
+  --primary-foreground: oklch(0.997 0.003 201);
+  --secondary: oklch(0.89 0.059 250);
+  --secondary-foreground: oklch(0.209 0.032 201);
+  --muted: oklch(0.919 0.029 221);
+  --muted-foreground: oklch(0.408 0.047 201);
+  --accent: oklch(0.857 0.071 196);
+  --accent-foreground: oklch(0.209 0.032 201);
+  --destructive: oklch(0.491 0.18 24);
+  --destructive-foreground: oklch(0.997 0.003 201);
+  --success: oklch(0.441 0.083 149);
+  --success-foreground: oklch(0.997 0.003 201);
+  --warning: oklch(0.844 0.14 68);
+  --warning-foreground: oklch(0.209 0.032 201);
+  --success-ink: oklch(0.441 0.083 149);
+  --warning-ink: oklch(0.433 0.101 68);
+  --destructive-ink: oklch(0.491 0.18 24);
+  --chart-1: oklch(0.56 0.152 196);
+  --chart-1-ink: oklch(0.434 0.114 196);
+  --chart-2: oklch(0.68 0.115 149);
+  --chart-2-ink: oklch(0.434 0.08 149);
+  --chart-3: oklch(0.61 0.152 254);
+  --chart-3-ink: oklch(0.434 0.114 254);
+  --chart-4: oklch(0.78 0.152 68);
+  --chart-4-ink: oklch(0.434 0.114 68);
+  --chart-5: oklch(0.62 0.152 322);
+  --chart-5-ink: oklch(0.434 0.114 322);
+  --border: oklch(0.746 0.054 221);
+  --input: oklch(0.625 0.057 221);
+  --ring: oklch(0.444 0.119 196);
+  --sidebar: oklch(0.93 0.034 221);
+  --sidebar-foreground: oklch(0.209 0.032 201);
+  --sidebar-primary: oklch(0.444 0.119 196);
+  --sidebar-primary-foreground: oklch(0.997 0.003 201);
+  --sidebar-accent: oklch(0.841 0.088 250);
+  --sidebar-accent-foreground: oklch(0.209 0.032 201);
+  --sidebar-border: oklch(0.714 0.065 221);
+  --sidebar-ring: oklch(0.444 0.119 196);
+  --shadow-color: oklch(0.268 0.048 221);
+  --font-sans: 'Trebuchet MS', system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-serif: Georgia, serif;
+  --radius: 0.55rem;
+  --spacing: 0.25rem;
+  --tracking-normal: 0.018em;
+  --shadow-x: 0px;
+  --shadow-y: 2px;
+  --shadow-blur: 5px;
+  --shadow-spread: -1px;
+  --shadow-opacity: 0.24;
+  --xeno-visor-shade: color-mix(in oklab, var(--shadow-color) 24%, transparent);
+  --shadow-2xs: 0 1px 1px var(--xeno-visor-shade);
+  --shadow-xs: 0 1px 2px var(--xeno-visor-shade);
+  --shadow-sm: 0 2px 4px -1px var(--xeno-visor-shade);
+  --shadow: 0 2px 4px -1px var(--xeno-visor-shade);
+  --shadow-md: 0 3px 6px -1px var(--xeno-visor-shade);
+  --shadow-lg: 0 6px 12px -3px var(--xeno-visor-shade);
+  --shadow-xl: 0 9px 18px -4px var(--xeno-visor-shade);
+  --shadow-2xl: 0 14px 28px -7px var(--xeno-visor-shade);
+}
+
+[data-theme='xeno-visor'].dark {
+  --background: oklch(0.176 0.027 221);
+  --foreground: oklch(0.938 0.028 201);
+  --card: oklch(0.222 0.036 221);
+  --card-foreground: oklch(0.938 0.028 201);
+  --popover: oklch(0.234 0.033 221);
+  --popover-foreground: oklch(0.938 0.028 201);
+  --primary: oklch(0.823 0.135 196);
+  --primary-foreground: oklch(0.137 0.023 201);
+  --secondary: oklch(0.333 0.066 250);
+  --secondary-foreground: oklch(0.938 0.028 201);
+  --muted: oklch(0.287 0.032 221);
+  --muted-foreground: oklch(0.777 0.053 201);
+  --accent: oklch(0.359 0.076 196);
+  --accent-foreground: oklch(0.938 0.028 201);
+  --destructive: oklch(0.748 0.145 24);
+  --destructive-foreground: oklch(0.137 0.023 201);
+  --success: oklch(0.802 0.133 149);
+  --success-foreground: oklch(0.137 0.023 201);
+  --warning: oklch(0.839 0.147 68);
+  --warning-foreground: oklch(0.137 0.023 201);
+  --success-ink: oklch(0.802 0.133 149);
+  --warning-ink: oklch(0.839 0.147 68);
+  --destructive-ink: oklch(0.748 0.145 24);
+  --chart-1: oklch(0.817 0.133 196);
+  --chart-1-ink: oklch(0.817 0.133 196);
+  --chart-2: oklch(0.788 0.132 149);
+  --chart-2-ink: oklch(0.788 0.132 149);
+  --chart-3: oklch(0.748 0.133 254);
+  --chart-3-ink: oklch(0.748 0.133 254);
+  --chart-4: oklch(0.864 0.133 68);
+  --chart-4-ink: oklch(0.864 0.133 68);
+  --chart-5: oklch(0.763 0.133 322);
+  --chart-5-ink: oklch(0.763 0.133 322);
+  --border: oklch(0.421 0.059 221);
+  --input: oklch(0.578 0.072 221);
+  --ring: oklch(0.823 0.135 196);
+  --sidebar: oklch(0.193 0.041 221);
+  --sidebar-foreground: oklch(0.938 0.028 201);
+  --sidebar-primary: oklch(0.823 0.135 196);
+  --sidebar-primary-foreground: oklch(0.137 0.023 201);
+  --sidebar-accent: oklch(0.339 0.081 250);
+  --sidebar-accent-foreground: oklch(0.938 0.028 201);
+  --sidebar-border: oklch(0.446 0.071 221);
+  --sidebar-ring: oklch(0.823 0.135 196);
+  --shadow-color: oklch(0.084 0.026 221);
+}
+
+/* Hydrozoan sample with trailing sensory filaments and paired optical scales. */
+[data-theme='xeno-visor'] {
+  --pw-linework: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cg id='half'%3E%3Cpath fill='none' stroke='black' stroke-width='3' opacity='1' d='M28 78Q40 47 116 36L159 46M33 158L52 184L120 202L163 190M61 81Q121 58 174 64M72 170L135 182L177 172' /%3E%3Cpath fill='none' stroke='black' stroke-width='1.5' opacity='1' d='M44 95L80 84L116 91M42 145L84 157L123 151M141 29L208 42' /%3E%3Cpath opacity='1' d='M49 111L70 120L49 129ZM95 109H104V132H95ZM111 114H120V127H111Z'/%3E%3Ccircle cx='76' cy='120' r='3' opacity='1'  /%3E%3C/g%3E%3Cuse href='%23half' transform='translate(480 0) scale(-1 1)'/%3E%3Ccircle cx='240' cy='116' r='96' opacity='0.45' stroke='black' fill='none' stroke-width='2' stroke-dasharray='30 6 3 6'/%3E%3Ccircle cx='240' cy='116' r='82' opacity='0.42' stroke='black' fill='none' stroke-width='6' stroke-dasharray='1 7'/%3E%3C/svg%3E");
+  --pw-inlay: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cpath opacity='0.42' d='M173 118Q205 5 289 73L313 100Q289 111 277 129L251 121L234 135L215 127L192 137Z'/%3E%3Cpath fill='none' stroke='black' stroke-width='3.8' opacity='1' d='M174 116C183 60 257 23 311 99L285 116L266 111L245 130L216 122L193 139ZM197 115Q207 55 255 60M226 115Q240 43 269 73M256 111Q268 63 289 93M206 138C180 162 260 170 200 199M229 136C205 162 262 156 239 195M254 135C309 163 213 179 263 216M278 128C318 157 263 167 288 189' /%3E%3Ccircle cx='211' cy='98' r='5' opacity='1'  /%3E%3Ccircle cx='254' cy='89' r='5' opacity='1'  /%3E%3Ccircle cx='280' cy='100' r='4' opacity='1'  /%3E%3Ccircle cx='200' cy='199' r='5' opacity='1'  /%3E%3Ccircle cx='239' cy='195' r='4' opacity='1'  /%3E%3Ccircle cx='263' cy='216' r='4' opacity='1'  /%3E%3Ccircle cx='288' cy='189' r='3' opacity='1'  /%3E%3C/svg%3E");
+  --pw-paint: linear-gradient(90deg,var(--chart-3),var(--primary),var(--chart-3));
+  --pw-glint: linear-gradient(140deg,var(--primary),var(--chart-2),var(--chart-4));
+  --pw-faint: color-mix(in oklab, var(--primary) 8%, transparent);
+  --pw-wash: color-mix(in oklab, var(--primary) 18%, transparent);
+  --pw-edge: var(--chart-2);
+  --pw-pattern: radial-gradient(ellipse at 50% 140%, transparent 55%,var(--pw-wash) 56%, transparent 58%);
+  --pw-marker: radial-gradient(ellipse at left, var(--pw-wash), transparent 94%), linear-gradient(0deg, var(--pw-edge) 2px, transparent 2px);
+  --pw-reveal: xeno-visor-reveal;
+}
+
+[data-theme='xeno-visor'] [data-slot='theme-art'] {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  pointer-events: none;
+}
+
+[data-theme='xeno-visor'] [data-slot='theme-art']::before,
+[data-theme='xeno-visor'] [data-slot='theme-art']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  mask: var(--pw-linework) center / contain no-repeat;
+  background: var(--pw-paint);
+}
+
+[data-theme='xeno-visor'] [data-slot='theme-art']::after {
+  mask-image: var(--pw-inlay);
+  background: var(--pw-glint);
+}
+
+[data-theme='xeno-visor'] [data-sidebar='sidebar'],
+[data-theme='xeno-visor'] [data-slot='sidebar-inset'] > header {
+  background-image: var(--pw-pattern);
+  border-color: var(--pw-edge);
+}
+
+[data-theme='xeno-visor'] [data-slot='page-header'] h1,
+[data-theme='xeno-visor'] [data-slot='card-title'] {
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+[data-theme='xeno-visor'] [data-slot='card'] {
+  background-image: radial-gradient(ellipse at 50% -80%, var(--pw-wash), transparent 67%);
+  border-radius: 2rem 0.5rem;
+  border-block-color: var(--pw-edge);
+}
+
+[data-theme='xeno-visor'] [data-sidebar='menu-button'][data-active='true'],
+[data-theme='xeno-visor'] [data-sidebar='menu-sub-button'][data-active='true'],
+[data-theme='xeno-visor'] [data-slot='tabs-trigger'][data-state='active'],
+[data-theme='xeno-visor'] [data-slot='table-row'][data-state='selected'] > td:first-child {
+  background-image: var(--pw-marker);
+  color: var(--foreground);
+}
+
+[data-theme='xeno-visor'] [data-slot='table-head'] {
+  background-image: var(--pw-pattern);
+  border-bottom: 1px solid var(--pw-edge);
+}
+
+[data-theme='xeno-visor'] [data-slot='button'][data-variant='default'] {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+[data-theme='xeno-visor'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 2px 4px var(--pw-wash));
+  background-color: color-mix(in oklab, var(--primary) 94%, var(--primary-foreground));
+}
+
+[data-theme='xeno-visor'] [data-slot='button'][data-variant='destructive'] {
+  color: var(--destructive-foreground);
+  background-color: var(--destructive);
+}
+
+[data-theme='xeno-visor'] [data-slot='button'][data-variant='default'] {
+  border-radius: 1.5rem 0.5rem;
+}
+
+[data-theme='xeno-visor'] [data-slot='card']:focus-within {
+  border-color: var(--primary);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme='xeno-visor'] [data-slot='theme-art']::after {
+    animation: var(--pw-reveal) 1.8s ease-out;
+  }
+}
+
+@keyframes xeno-visor-reveal {
+  from { opacity: 0; transform: translateY(5%) scale(0.85); }
+  70% { transform: translateY(-2%); }
+}

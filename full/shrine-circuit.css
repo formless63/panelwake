@@ -1,0 +1,215 @@
+[data-theme='shrine-circuit'] {
+  --background: oklch(0.953 0.026 233);
+  --foreground: oklch(0.218 0.015 233);
+  --card: oklch(0.991 0.02 233);
+  --card-foreground: oklch(0.218 0.015 233);
+  --popover: oklch(0.995 0.02 233);
+  --popover-foreground: oklch(0.218 0.015 233);
+  --primary: oklch(0.442 0.108 228);
+  --primary-foreground: oklch(0.998 0.005 233);
+  --secondary: oklch(0.858 0.046 233);
+  --secondary-foreground: oklch(0.218 0.015 233);
+  --muted: oklch(0.905 0.033 233);
+  --muted-foreground: oklch(0.414 0.036 233);
+  --accent: oklch(0.884 0.063 226);
+  --accent-foreground: oklch(0.218 0.015 233);
+  --destructive: oklch(0.47 0.165 23);
+  --destructive-foreground: oklch(0.998 0.005 233);
+  --destructive-ink: oklch(0.414 0.147 23);
+  --success: oklch(0.47 0.109 162);
+  --success-foreground: oklch(0.998 0.005 233);
+  --success-ink: oklch(0.414 0.097 162);
+  --warning: oklch(0.47 0.141 60);
+  --warning-foreground: oklch(0.998 0.005 233);
+  --warning-ink: oklch(0.414 0.125 60);
+  --border: oklch(0.754 0.042 233);
+  --input: oklch(0.615 0.052 233);
+  --ring: oklch(0.442 0.108 228);
+  --chart-1: oklch(0.547 0.145 225);
+  --chart-1-ink: oklch(0.411 0.113 225);
+  --chart-2: oklch(0.547 0.145 60);
+  --chart-2-ink: oklch(0.411 0.113 60);
+  --chart-3: oklch(0.547 0.11 162);
+  --chart-3-ink: oklch(0.411 0.113 162);
+  --chart-4: oklch(0.547 0.145 310);
+  --chart-4-ink: oklch(0.411 0.113 310);
+  --chart-5: oklch(0.547 0.145 13);
+  --chart-5-ink: oklch(0.411 0.113 13);
+  --sidebar: oklch(0.922 0.033 233);
+  --sidebar-foreground: oklch(0.218 0.015 233);
+  --sidebar-primary: oklch(0.442 0.108 228);
+  --sidebar-primary-foreground: oklch(0.998 0.005 233);
+  --sidebar-accent: oklch(0.844 0.065 226);
+  --sidebar-accent-foreground: oklch(0.218 0.015 233);
+  --sidebar-border: oklch(0.733 0.049 233);
+  --sidebar-ring: oklch(0.442 0.108 228);
+  --shadow-color: oklch(0.25 0.015 233);
+  --font-sans: 'Trebuchet MS', system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-serif: Georgia, serif;
+  --radius: 0.875rem;
+  --shadow-x: 0px;
+  --shadow-y: 3px;
+  --shadow-blur: 10px;
+  --shadow-spread: -3px;
+  --shadow-opacity: 0.16;
+  --shadow-2xs: 0 1px 1px color-mix(in oklab, var(--shadow-color) 8%, transparent);
+  --shadow-xs: 0 1px 3px color-mix(in oklab, var(--shadow-color) 12%, transparent);
+  --shadow-sm: 0 2px 6px -2px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow: 0 3px 10px -3px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow-md: 0 5px 14px -4px color-mix(in oklab, var(--shadow-color) 24%, transparent);
+  --shadow-lg: 0 8px 18px -5px color-mix(in oklab, var(--shadow-color) 28%, transparent);
+  --shadow-xl: 0 12px 28px -6px color-mix(in oklab, var(--shadow-color) 34%, transparent);
+  --shadow-2xl: 0 18px 45px -8px color-mix(in oklab, var(--shadow-color) 42%, transparent);
+  --tracking-normal: 0.01em;
+  --spacing: 0.25rem;
+}
+
+[data-theme='shrine-circuit'].dark {
+  --background: oklch(0.17 0.026 233);
+  --foreground: oklch(0.952 0.015 233);
+  --card: oklch(0.229 0.02 233);
+  --card-foreground: oklch(0.952 0.015 233);
+  --popover: oklch(0.245 0.02 233);
+  --popover-foreground: oklch(0.952 0.015 233);
+  --primary: oklch(0.823 0.139 228);
+  --primary-foreground: oklch(0.145 0.005 233);
+  --secondary: oklch(0.337 0.046 233);
+  --secondary-foreground: oklch(0.952 0.015 233);
+  --muted: oklch(0.281 0.033 233);
+  --muted-foreground: oklch(0.781 0.036 233);
+  --accent: oklch(0.342 0.063 226);
+  --accent-foreground: oklch(0.952 0.015 233);
+  --destructive: oklch(0.762 0.165 23);
+  --destructive-foreground: oklch(0.145 0.005 233);
+  --destructive-ink: oklch(0.805 0.147 23);
+  --success: oklch(0.762 0.109 162);
+  --success-foreground: oklch(0.145 0.005 233);
+  --success-ink: oklch(0.805 0.097 162);
+  --warning: oklch(0.762 0.141 60);
+  --warning-foreground: oklch(0.145 0.005 233);
+  --warning-ink: oklch(0.805 0.125 60);
+  --border: oklch(0.418 0.042 233);
+  --input: oklch(0.576 0.052 233);
+  --ring: oklch(0.823 0.139 228);
+  --chart-1: oklch(0.775 0.145 225);
+  --chart-1-ink: oklch(0.805 0.113 225);
+  --chart-2: oklch(0.775 0.145 60);
+  --chart-2-ink: oklch(0.805 0.113 60);
+  --chart-3: oklch(0.775 0.11 162);
+  --chart-3-ink: oklch(0.805 0.113 162);
+  --chart-4: oklch(0.775 0.145 310);
+  --chart-4-ink: oklch(0.805 0.113 310);
+  --chart-5: oklch(0.775 0.145 13);
+  --chart-5-ink: oklch(0.805 0.113 13);
+  --sidebar: oklch(0.145 0.033 233);
+  --sidebar-foreground: oklch(0.952 0.015 233);
+  --sidebar-primary: oklch(0.823 0.139 228);
+  --sidebar-primary-foreground: oklch(0.145 0.005 233);
+  --sidebar-accent: oklch(0.32 0.065 226);
+  --sidebar-accent-foreground: oklch(0.952 0.015 233);
+  --sidebar-border: oklch(0.406 0.049 233);
+  --sidebar-ring: oklch(0.823 0.139 228);
+  --shadow-color: oklch(0.078 0.015 233);
+}
+
+/* Ceramic petals open around a copper rotor and luminous contact points. */
+[data-theme='shrine-circuit'] {
+  --pw-linework: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cg id='half'%3E%3Cpath fill='none' stroke='black' stroke-width='3' opacity='1' d='M20 121H103L120 139H161M38 107H116L126 118H145M46 152H97L119 171H160M84 74H114L139 99H158M134 36L167 70M147 190L170 166' /%3E%3Ccircle cx='30' cy='107' r='5' opacity='1' stroke='black' fill='none' stroke-width='3' /%3E%3Ccircle cx='76' cy='74' r='5' opacity='1' stroke='black' fill='none' stroke-width='3' /%3E%3Ccircle cx='126' cy='30' r='6' opacity='1' stroke='black' fill='none' stroke-width='3' /%3E%3Ccircle cx='39' cy='152' r='4' opacity='1'  /%3E%3Ccircle cx='137' cy='197' r='6' opacity='1' stroke='black' fill='none' stroke-width='3' /%3E%3Ccircle cx='67' cy='137' r='3' opacity='1'  /%3E%3C/g%3E%3Cuse href='%23half' transform='translate(480 0) scale(-1 1)'/%3E%3Cg id='blade'%3E%3Cpath fill='none' stroke='black' stroke-width='3' opacity='1' d='M240 93C226 83 201 67 240 14C279 67 254 83 240 93Z' /%3E%3Cpath opacity='0.65' d='M240 30Q211 65 240 78Z'/%3E%3Cpath fill='none' stroke='black' stroke-width='2' opacity='1' d='M240 33V76L246 68' /%3E%3C/g%3E%3Cuse href='%23blade' transform='rotate(45 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(90 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(135 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(180 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(225 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(270 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(315 240 120)'/%3E%3C/svg%3E");
+  --pw-inlay: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cg transform='rotate(22.5 240 120)'%3E%3Cg id='blade'%3E%3Cpath fill='none' stroke='black' stroke-width='3' opacity='1' d='M240 99Q213 68 240 41Q267 68 240 99Z' /%3E%3Ccircle cx='240' cy='64' r='6' opacity='1'  /%3E%3Ccircle cx='240' cy='26' r='3' opacity='1'  /%3E%3C/g%3E%3Cuse href='%23blade' transform='rotate(45 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(90 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(135 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(180 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(225 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(270 240 120)'/%3E%3Cuse href='%23blade' transform='rotate(315 240 120)'/%3E%3C/g%3E%3Ccircle cx='240' cy='120' r='24' opacity='1' stroke='black' fill='none' stroke-width='4' /%3E%3Ccircle cx='240' cy='120' r='16' opacity='1' stroke='black' fill='none' stroke-width='2' /%3E%3Ccircle cx='240' cy='120' r='8' opacity='1'  /%3E%3Cg id='half'%3E%3Cpath fill='none' stroke='black' stroke-width='2.5' opacity='1' d='M26 129H92L130 161M100 65H119L141 85M123 133H160' /%3E%3Ccircle cx='163' cy='133' r='4' opacity='1'  /%3E%3Ccircle cx='96' cy='65' r='4' opacity='1'  /%3E%3C/g%3E%3Cuse href='%23half' transform='translate(480 0) scale(-1 1)'/%3E%3C/svg%3E");
+  --pw-paint: radial-gradient(ellipse,var(--primary) 12%,var(--chart-1) 51%,var(--primary));
+  --pw-glint: var(--chart-2);
+  --pw-faint: color-mix(in oklab, var(--primary) 8%, transparent);
+  --pw-wash: color-mix(in oklab, var(--primary) 18%, transparent);
+  --pw-edge: var(--chart-2);
+  --pw-pattern: repeating-radial-gradient(circle at 80% 0,transparent 0 1.8rem, var(--pw-faint) 1.85rem 1.94rem, transparent 2rem 2.2rem);
+  --pw-marker: radial-gradient(circle at center bottom, var(--pw-wash), transparent 70%), linear-gradient(0deg, var(--primary) 2px,transparent 2px);
+  --pw-reveal: shrine-circuit-reveal;
+}
+
+[data-theme='shrine-circuit'] [data-slot='theme-art'] {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  pointer-events: none;
+}
+
+[data-theme='shrine-circuit'] [data-slot='theme-art']::before,
+[data-theme='shrine-circuit'] [data-slot='theme-art']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  mask: var(--pw-linework) center / contain no-repeat;
+  background: var(--pw-paint);
+}
+
+[data-theme='shrine-circuit'] [data-slot='theme-art']::after {
+  mask-image: var(--pw-inlay);
+  background: var(--pw-glint);
+}
+
+[data-theme='shrine-circuit'] [data-sidebar='sidebar'],
+[data-theme='shrine-circuit'] [data-slot='sidebar-inset'] > header {
+  background-image: var(--pw-pattern);
+  border-color: var(--pw-edge);
+}
+
+[data-theme='shrine-circuit'] [data-slot='page-header'] h1,
+[data-theme='shrine-circuit'] [data-slot='card-title'] {
+  font-family: var(--font-serif);
+  letter-spacing: 0.05em;
+}
+
+[data-theme='shrine-circuit'] [data-slot='card'] {
+  border-color: color-mix(in oklab, var(--chart-2) 55%, var(--border));
+  background-image: radial-gradient(circle, var(--primary) 2px, transparent 3px 5px, var(--chart-2) 5px 6px, transparent 7px),linear-gradient(90deg, transparent, var(--pw-edge), transparent);
+  background-position: center bottom, center bottom 8px;
+  background-size: 18px 18px, 85% 1px;
+  background-repeat: no-repeat;
+}
+
+[data-theme='shrine-circuit'] [data-sidebar='menu-button'][data-active='true'],
+[data-theme='shrine-circuit'] [data-sidebar='menu-sub-button'][data-active='true'],
+[data-theme='shrine-circuit'] [data-slot='tabs-trigger'][data-state='active'],
+[data-theme='shrine-circuit'] [data-slot='table-row'][data-state='selected'] > td:first-child {
+  background-image: var(--pw-marker);
+  color: var(--foreground);
+}
+
+[data-theme='shrine-circuit'] [data-slot='table-head'] {
+  background-image: var(--pw-pattern);
+  border-bottom: 1px solid var(--pw-edge);
+}
+
+[data-theme='shrine-circuit'] [data-slot='button'][data-variant='default'] {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+[data-theme='shrine-circuit'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 2px 4px var(--pw-wash));
+  background-color: color-mix(in oklab, var(--primary) 94%, var(--primary-foreground));
+}
+
+[data-theme='shrine-circuit'] [data-slot='button'][data-variant='destructive'] {
+  color: var(--destructive-foreground);
+  background-color: var(--destructive);
+}
+
+[data-theme='shrine-circuit'] [data-slot='button'][data-variant='default'] {
+  border-radius: 1.5rem;
+}
+
+[data-theme='shrine-circuit'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 0 5px var(--chart-1));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme='shrine-circuit'] [data-slot='theme-art']::after {
+    animation: var(--pw-reveal) 1.8s ease-out;
+  }
+}
+
+@keyframes shrine-circuit-reveal {
+  from { transform: rotate(-23deg) scale(0.62); opacity: 0; }
+}

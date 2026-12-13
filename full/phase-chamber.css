@@ -1,0 +1,208 @@
+[data-theme='phase-chamber'] {
+  --background: oklch(0.942 0.017 231);
+  --foreground: oklch(0.202 0.012 231);
+  --card: oklch(0.997 0.007 231);
+  --popover: oklch(0.984 0.012 231);
+  --primary: oklch(0.446 0.165 239);
+  --secondary: oklch(0.808 0.035 231);
+  --muted: oklch(0.868 0.018 231);
+  --accent: oklch(0.868 0.062 239);
+  --destructive: oklch(0.469 0.178 12);
+  --success: oklch(0.426 0.124 158);
+  --warning: oklch(0.45 0.124 49);
+  --border: oklch(0.75 0.034 231);
+  --input: oklch(0.546 0.046 231);
+  --ring: oklch(0.446 0.165 239);
+  --sidebar: oklch(0.986 0.017 231);
+  --card-foreground: oklch(0.202 0.012 231);
+  --popover-foreground: oklch(0.202 0.012 231);
+  --primary-foreground: oklch(0.998 0.003 231);
+  --secondary-foreground: oklch(0.202 0.012 231);
+  --muted-foreground: oklch(0.403 0.03 231);
+  --accent-foreground: oklch(0.202 0.012 231);
+  --destructive-foreground: oklch(0.998 0.003 231);
+  --success-foreground: oklch(0.998 0.003 231);
+  --warning-foreground: oklch(0.998 0.003 231);
+  --sidebar-foreground: oklch(0.202 0.012 231);
+  --sidebar-primary: oklch(0.446 0.165 239);
+  --sidebar-primary-foreground: oklch(0.998 0.003 231);
+  --sidebar-accent: oklch(0.868 0.062 239);
+  --sidebar-accent-foreground: oklch(0.202 0.012 231);
+  --sidebar-border: oklch(0.75 0.034 231);
+  --sidebar-ring: oklch(0.446 0.165 239);
+  --destructive-ink: oklch(0.411 0.135 12);
+  --success-ink: oklch(0.411 0.135 158);
+  --warning-ink: oklch(0.411 0.135 49);
+  --chart-1: oklch(0.5700000000000001 0.153 239);
+  --chart-1-ink: oklch(0.417 0.122 239);
+  --chart-2: oklch(0.63 0.153 49);
+  --chart-2-ink: oklch(0.417 0.122 49);
+  --chart-3: oklch(0.51 0.153 158);
+  --chart-3-ink: oklch(0.417 0.122 158);
+  --chart-4: oklch(0.5700000000000001 0.153 290);
+  --chart-4-ink: oklch(0.417 0.122 290);
+  --chart-5: oklch(0.63 0.153 345);
+  --chart-5-ink: oklch(0.417 0.122 345);
+}
+
+[data-theme='phase-chamber'].dark {
+  --background: oklch(0.156 0.017 231);
+  --foreground: oklch(0.955 0.012 231);
+  --card: oklch(0.222 0.007 231);
+  --popover: oklch(0.241 0.012 231);
+  --primary: oklch(0.785 0.165 239);
+  --secondary: oklch(0.344 0.035 231);
+  --muted: oklch(0.292 0.018 231);
+  --accent: oklch(0.356 0.062 239);
+  --destructive: oklch(0.757 0.178 12);
+  --success: oklch(0.848 0.124 158);
+  --warning: oklch(0.847 0.124 49);
+  --border: oklch(0.44 0.034 231);
+  --input: oklch(0.592 0.046 231);
+  --ring: oklch(0.785 0.165 239);
+  --sidebar: oklch(0.19 0.017 231);
+  --card-foreground: oklch(0.955 0.012 231);
+  --popover-foreground: oklch(0.955 0.012 231);
+  --primary-foreground: oklch(0.144 0.003 231);
+  --secondary-foreground: oklch(0.955 0.012 231);
+  --muted-foreground: oklch(0.777 0.03 231);
+  --accent-foreground: oklch(0.955 0.012 231);
+  --destructive-foreground: oklch(0.144 0.003 231);
+  --success-foreground: oklch(0.144 0.003 231);
+  --warning-foreground: oklch(0.144 0.003 231);
+  --sidebar-foreground: oklch(0.955 0.012 231);
+  --sidebar-primary: oklch(0.785 0.165 239);
+  --sidebar-primary-foreground: oklch(0.144 0.003 231);
+  --sidebar-accent: oklch(0.356 0.062 239);
+  --sidebar-accent-foreground: oklch(0.955 0.012 231);
+  --sidebar-border: oklch(0.44 0.034 231);
+  --sidebar-ring: oklch(0.785 0.165 239);
+  --destructive-ink: oklch(0.797 0.135 12);
+  --success-ink: oklch(0.797 0.135 158);
+  --warning-ink: oklch(0.797 0.135 49);
+  --chart-1: oklch(0.7929999999999999 0.153 239);
+  --chart-1-ink: oklch(0.787 0.122 239);
+  --chart-2: oklch(0.858 0.153 49);
+  --chart-2-ink: oklch(0.787 0.122 49);
+  --chart-3: oklch(0.728 0.153 158);
+  --chart-3-ink: oklch(0.787 0.122 158);
+  --chart-4: oklch(0.7929999999999999 0.153 290);
+  --chart-4-ink: oklch(0.787 0.122 290);
+  --chart-5: oklch(0.858 0.153 345);
+  --chart-5-ink: oklch(0.787 0.122 345);
+}
+
+[data-theme='phase-chamber'] {
+  --font-sans: system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-serif: Georgia, serif;
+  --radius: 0.375rem;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --shadow-color: oklch(0.11 0.022 253 / 0.22);
+  --shadow-2xs: 0 1px var(--shadow-color);
+  --shadow-xs: 0 2px 2px -1px var(--shadow-color);
+  --shadow-sm: 0 3px 5px -2px var(--shadow-color);
+  --shadow: 0 4px 7px -2px var(--shadow-color);
+  --shadow-md: 0 5px 10px -3px var(--shadow-color);
+  --shadow-lg: 0 8px 16px -5px var(--shadow-color);
+  --shadow-xl: 0 12px 22px -5px var(--shadow-color);
+  --shadow-2xl: 0 22px 42px -7px var(--shadow-color);
+}
+
+/* Interlocking folded planes exchange a floating tessera. */
+[data-theme='phase-chamber'] {
+  --pw-linework: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cpath opacity='1' d='M51 93L163 19L234 64L197 85L162 61L84 111ZM51 100L83 118L87 169L163 218L53 183ZM91 122L159 76V103L117 134L117 159L92 150ZM166 110L202 132L168 151L137 132Z'/%3E%3Cpath fill='none' stroke='black' stroke-width='2' opacity='1' d='M165 25V56M54 92L54 164M86 168L162 195L238 148L225 123M176 206L226 174M121 165L151 180L198 149M168 109V83L189 94M16 120H40M28 108V132M190 26H218' /%3E%3Cpath opacity='0.36' d='M88 111L162 64L195 88L169 102L161 71L91 118ZM89 169L161 199L161 213ZM117 163L119 136L161 109L133 132L158 147Z'/%3E%3C/svg%3E");
+  --pw-inlay: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cg transform='rotate(180 240 120)'%3E%3Cpath opacity='1' d='M51 93L163 19L234 64L197 85L162 61L84 111ZM51 100L83 118L87 169L163 218L53 183ZM91 122L159 76V103L117 134L117 159L92 150ZM166 110L202 132L168 151L137 132Z'/%3E%3Cpath fill='none' stroke='black' stroke-width='2' opacity='1' d='M165 25V56M54 92L54 164M86 168L162 195L238 148L225 123M176 206L226 174M121 165L151 180L198 149M168 109V83L189 94M16 120H40M28 108V132M190 26H218' /%3E%3Cpath opacity='0.36' d='M88 111L162 64L195 88L169 102L161 71L91 118ZM89 169L161 199L161 213ZM117 163L119 136L161 109L133 132L158 147Z'/%3E%3C/g%3E%3Cpath opacity='1' d='M227 94L244 83L261 94L243 106ZM227 99L242 109V127L227 117ZM246 109L261 98V116L246 127Z'/%3E%3C/svg%3E");
+  --pw-paint: linear-gradient(135deg,var(--primary),var(--chart-1));
+  --pw-glint: linear-gradient(135deg,var(--chart-4),var(--chart-2));
+  --pw-faint: color-mix(in oklab, var(--primary) 8%, transparent);
+  --pw-wash: color-mix(in oklab, var(--primary) 18%, transparent);
+  --pw-edge: var(--primary);
+  --pw-pattern: linear-gradient(120deg, var(--pw-faint) 18%, transparent 18% 82%, color-mix(in oklab, var(--chart-2) 12%,transparent) 82%);
+  --pw-marker: linear-gradient(115deg,var(--primary) 6px, transparent 6px),linear-gradient(295deg,var(--chart-2) 6px,transparent 6px), var(--pw-pattern);
+  --pw-reveal: phase-chamber-reveal;
+}
+
+[data-theme='phase-chamber'] [data-slot='theme-art'] {
+  overflow: clip;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  pointer-events: none;
+}
+
+[data-theme='phase-chamber'] [data-slot='theme-art']::before,
+[data-theme='phase-chamber'] [data-slot='theme-art']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  mask: var(--pw-linework) center / contain no-repeat;
+  background: var(--pw-paint);
+}
+
+[data-theme='phase-chamber'] [data-slot='theme-art']::after {
+  mask-image: var(--pw-inlay);
+  background: var(--pw-glint);
+}
+
+[data-theme='phase-chamber'] [data-sidebar='sidebar'],
+[data-theme='phase-chamber'] [data-slot='sidebar-inset'] > header {
+  background-image: var(--pw-pattern);
+  border-color: var(--pw-edge);
+}
+
+[data-theme='phase-chamber'] [data-slot='page-header'] h1,
+[data-theme='phase-chamber'] [data-slot='card-title'] {
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+[data-theme='phase-chamber'] [data-slot='card'] {
+  background-image: linear-gradient(135deg,var(--primary) 14px,transparent 14px),linear-gradient(315deg,var(--chart-2) 14px,transparent 14px);
+  border-radius: 0.2rem 1rem;
+}
+
+[data-theme='phase-chamber'] [data-sidebar='menu-button'][data-active='true'],
+[data-theme='phase-chamber'] [data-sidebar='menu-sub-button'][data-active='true'],
+[data-theme='phase-chamber'] [data-slot='tabs-trigger'][data-state='active'],
+[data-theme='phase-chamber'] [data-slot='table-row'][data-state='selected'] > td:first-child {
+  background-image: var(--pw-marker);
+  color: var(--foreground);
+}
+
+[data-theme='phase-chamber'] [data-slot='table-head'] {
+  background-image: var(--pw-pattern);
+  border-bottom: 1px solid var(--pw-edge);
+}
+
+[data-theme='phase-chamber'] [data-slot='button'][data-variant='default'] {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+[data-theme='phase-chamber'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 2px 4px var(--pw-wash));
+  background-color: color-mix(in oklab, var(--primary) 94%, var(--primary-foreground));
+}
+
+[data-theme='phase-chamber'] [data-slot='button'][data-variant='destructive'] {
+  color: var(--destructive-foreground);
+  background-color: var(--destructive);
+}
+
+[data-theme='phase-chamber'] [data-slot='button'][data-variant='default'] {
+  border-radius: 0.25rem 1rem;
+  border-inline-end: 0.25rem solid var(--chart-2);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme='phase-chamber'] [data-slot='theme-art']::after {
+    animation: var(--pw-reveal) 1.8s ease-out;
+  }
+}
+
+@keyframes phase-chamber-reveal {
+  from { opacity: 0; transform: translateX(4%) rotate(8deg); }
+}

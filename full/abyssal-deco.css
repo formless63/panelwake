@@ -1,0 +1,214 @@
+[data-theme='abyssal-deco'] {
+  --background: oklch(0.953 0.039 188);
+  --foreground: oklch(0.218 0.021 188);
+  --card: oklch(0.991 0.03 188);
+  --card-foreground: oklch(0.218 0.021 188);
+  --popover: oklch(0.995 0.03 188);
+  --popover-foreground: oklch(0.218 0.021 188);
+  --primary: oklch(0.442 0.108 76);
+  --primary-foreground: oklch(0.998 0.008 188);
+  --secondary: oklch(0.858 0.069 188);
+  --secondary-foreground: oklch(0.218 0.021 188);
+  --muted: oklch(0.905 0.049 188);
+  --muted-foreground: oklch(0.414 0.054 188);
+  --accent: oklch(0.884 0.063 186);
+  --accent-foreground: oklch(0.218 0.021 188);
+  --destructive: oklch(0.47 0.165 23);
+  --destructive-foreground: oklch(0.998 0.008 188);
+  --destructive-ink: oklch(0.414 0.147 23);
+  --success: oklch(0.47 0.109 174);
+  --success-foreground: oklch(0.998 0.008 188);
+  --success-ink: oklch(0.414 0.097 174);
+  --warning: oklch(0.47 0.141 81);
+  --warning-foreground: oklch(0.998 0.008 188);
+  --warning-ink: oklch(0.414 0.125 81);
+  --border: oklch(0.754 0.062 188);
+  --input: oklch(0.615 0.077 188);
+  --ring: oklch(0.442 0.108 76);
+  --chart-1: oklch(0.547 0.145 78);
+  --chart-1-ink: oklch(0.411 0.113 78);
+  --chart-2: oklch(0.547 0.11 174);
+  --chart-2-ink: oklch(0.411 0.113 174);
+  --chart-3: oklch(0.547 0.145 29);
+  --chart-3-ink: oklch(0.411 0.113 29);
+  --chart-4: oklch(0.547 0.145 223);
+  --chart-4-ink: oklch(0.411 0.113 223);
+  --chart-5: oklch(0.547 0.145 336);
+  --chart-5-ink: oklch(0.411 0.113 336);
+  --sidebar: oklch(0.922 0.049 188);
+  --sidebar-foreground: oklch(0.218 0.021 188);
+  --sidebar-primary: oklch(0.442 0.108 76);
+  --sidebar-primary-foreground: oklch(0.998 0.008 188);
+  --sidebar-accent: oklch(0.844 0.065 186);
+  --sidebar-accent-foreground: oklch(0.218 0.021 188);
+  --sidebar-border: oklch(0.733 0.073 188);
+  --sidebar-ring: oklch(0.442 0.108 76);
+  --shadow-color: oklch(0.25 0.021 188);
+  --font-sans: 'Gill Sans', system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-serif: Georgia, serif;
+  --radius: 0.25rem;
+  --shadow-x: 0px;
+  --shadow-y: 3px;
+  --shadow-blur: 10px;
+  --shadow-spread: -3px;
+  --shadow-opacity: 0.16;
+  --shadow-2xs: 0 1px 1px color-mix(in oklab, var(--shadow-color) 8%, transparent);
+  --shadow-xs: 0 1px 3px color-mix(in oklab, var(--shadow-color) 12%, transparent);
+  --shadow-sm: 0 2px 6px -2px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow: 0 3px 10px -3px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow-md: 0 5px 14px -4px color-mix(in oklab, var(--shadow-color) 24%, transparent);
+  --shadow-lg: 0 8px 18px -5px color-mix(in oklab, var(--shadow-color) 28%, transparent);
+  --shadow-xl: 0 12px 28px -6px color-mix(in oklab, var(--shadow-color) 34%, transparent);
+  --shadow-2xl: 0 18px 45px -8px color-mix(in oklab, var(--shadow-color) 42%, transparent);
+  --tracking-normal: 0.01em;
+  --spacing: 0.25rem;
+}
+
+[data-theme='abyssal-deco'].dark {
+  --background: oklch(0.17 0.039 188);
+  --foreground: oklch(0.952 0.021 188);
+  --card: oklch(0.229 0.03 188);
+  --card-foreground: oklch(0.952 0.021 188);
+  --popover: oklch(0.245 0.03 188);
+  --popover-foreground: oklch(0.952 0.021 188);
+  --primary: oklch(0.823 0.139 76);
+  --primary-foreground: oklch(0.145 0.008 188);
+  --secondary: oklch(0.337 0.069 188);
+  --secondary-foreground: oklch(0.952 0.021 188);
+  --muted: oklch(0.281 0.049 188);
+  --muted-foreground: oklch(0.781 0.054 188);
+  --accent: oklch(0.342 0.063 186);
+  --accent-foreground: oklch(0.952 0.021 188);
+  --destructive: oklch(0.762 0.165 23);
+  --destructive-foreground: oklch(0.145 0.008 188);
+  --destructive-ink: oklch(0.805 0.147 23);
+  --success: oklch(0.762 0.109 174);
+  --success-foreground: oklch(0.145 0.008 188);
+  --success-ink: oklch(0.805 0.097 174);
+  --warning: oklch(0.762 0.141 81);
+  --warning-foreground: oklch(0.145 0.008 188);
+  --warning-ink: oklch(0.805 0.125 81);
+  --border: oklch(0.418 0.062 188);
+  --input: oklch(0.576 0.077 188);
+  --ring: oklch(0.823 0.139 76);
+  --chart-1: oklch(0.775 0.145 78);
+  --chart-1-ink: oklch(0.805 0.113 78);
+  --chart-2: oklch(0.775 0.11 174);
+  --chart-2-ink: oklch(0.805 0.113 174);
+  --chart-3: oklch(0.775 0.145 29);
+  --chart-3-ink: oklch(0.805 0.113 29);
+  --chart-4: oklch(0.775 0.145 223);
+  --chart-4-ink: oklch(0.805 0.113 223);
+  --chart-5: oklch(0.775 0.145 336);
+  --chart-5-ink: oklch(0.805 0.113 336);
+  --sidebar: oklch(0.145 0.049 188);
+  --sidebar-foreground: oklch(0.952 0.021 188);
+  --sidebar-primary: oklch(0.823 0.139 76);
+  --sidebar-primary-foreground: oklch(0.145 0.008 188);
+  --sidebar-accent: oklch(0.32 0.065 186);
+  --sidebar-accent-foreground: oklch(0.952 0.021 188);
+  --sidebar-border: oklch(0.406 0.073 188);
+  --sidebar-ring: oklch(0.823 0.139 76);
+  --shadow-color: oklch(0.078 0.021 188);
+}
+
+/* An articulated diving bell set inside a stepped brass sunburst. */
+[data-theme='abyssal-deco'] {
+  --pw-linework: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cg id='half'%3E%3Cpath fill='none' stroke='black' stroke-width='2' opacity='1' d='M239 14H195V28H158V43H124V61H96V79H66V99H38V146H66V166H96V184H124V198H158V213H193V225H240M239 22H202V36H165V51H131V69H103V87H73V107H45V138H73V158H103V176H131V190H165V205H200V217H240' /%3E%3Cpath opacity='0.72' d='M160 116L105 91H149ZM157 125L73 113V125ZM157 133L103 151H142ZM165 92L142 59H164ZM167 151L133 166L165 184ZM188 76L177 45H205ZM190 170L175 193H201Z'/%3E%3Cpath fill='none' stroke='black' stroke-width='4' opacity='1' d='M235 59Q186 61 186 119V156L172 177H239M228 72Q200 79 196 124V154L190 166H239' /%3E%3C/g%3E%3Cuse href='%23half' transform='translate(480 0) scale(-1 1)'/%3E%3Ccircle cx='240' cy='120' r='35' opacity='1' stroke='black' fill='none' stroke-width='5' /%3E%3Ccircle cx='240' cy='120' r='46' opacity='0.85' stroke='black' fill='none' stroke-width='5' stroke-dasharray='2 10'/%3E%3Ccircle cx='240' cy='47' r='10' opacity='1' stroke='black' fill='none' stroke-width='3' /%3E%3Cpath fill='none' stroke='black' stroke-width='3' opacity='1' d='M240 6V37M216 61V55H264V61M202 186H277M218 194H262' /%3E%3C/svg%3E");
+  --pw-inlay: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Ccircle cx='240' cy='120' r='27' opacity='1' stroke='black' fill='none' stroke-width='2.5' /%3E%3Cpath opacity='1' d='M218 123Q225 91 259 107Q228 109 218 123Z'/%3E%3Cg id='half'%3E%3Ccircle cx='98' cy='124' r='5' opacity='1'  /%3E%3Ccircle cx='132' cy='102' r='3' opacity='1'  /%3E%3Ccircle cx='143' cy='136' r='4' opacity='1'  /%3E%3Ccircle cx='151' cy='79' r='4' opacity='1' stroke='black' fill='none' stroke-width='2' /%3E%3Ccircle cx='183' cy='47' r='6' opacity='1' stroke='black' fill='none' stroke-width='2' /%3E%3Ccircle cx='170' cy='28' r='3' opacity='1'  /%3E%3Cpath fill='none' stroke='black' stroke-width='3' opacity='1' d='M208 160V171M221 162V172' /%3E%3C/g%3E%3Cuse href='%23half' transform='translate(480 0) scale(-1 1)'/%3E%3Cpath fill='none' stroke='black' stroke-width='2' opacity='1' d='M214 130Q227 124 238 130T264 130M219 138Q227 133 238 138T259 138' /%3E%3C/svg%3E");
+  --pw-paint: linear-gradient(130deg,var(--primary) 34%,var(--chart-1),var(--primary) 59%,var(--chart-3) 78%);
+  --pw-glint: var(--chart-2);
+  --pw-faint: color-mix(in oklab, var(--primary) 8%, transparent);
+  --pw-wash: color-mix(in oklab, var(--primary) 18%, transparent);
+  --pw-edge: var(--primary);
+  --pw-pattern: repeating-conic-gradient(from 162deg at 62% -15%, transparent 0 3deg, var(--pw-faint) 8deg, transparent 12deg 17deg);
+  --pw-marker: linear-gradient(0deg, var(--pw-edge) 1px, transparent 1px calc(100% - 1px), var(--pw-edge) 0), radial-gradient(ellipse at bottom, var(--pw-wash), transparent 72%);
+  --pw-reveal: abyssal-deco-reveal;
+}
+
+[data-theme='abyssal-deco'] [data-slot='theme-art'] {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  pointer-events: none;
+}
+
+[data-theme='abyssal-deco'] [data-slot='theme-art']::before,
+[data-theme='abyssal-deco'] [data-slot='theme-art']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  mask: var(--pw-linework) center / contain no-repeat;
+  background: var(--pw-paint);
+}
+
+[data-theme='abyssal-deco'] [data-slot='theme-art']::after {
+  mask-image: var(--pw-inlay);
+  background: var(--pw-glint);
+}
+
+[data-theme='abyssal-deco'] [data-sidebar='sidebar'],
+[data-theme='abyssal-deco'] [data-slot='sidebar-inset'] > header {
+  background-image: var(--pw-pattern);
+  border-color: var(--pw-edge);
+}
+
+[data-theme='abyssal-deco'] [data-slot='page-header'] h1,
+[data-theme='abyssal-deco'] [data-slot='card-title'] {
+  font-family: var(--font-serif);
+  letter-spacing: 0.05em;
+}
+
+[data-theme='abyssal-deco'] [data-slot='card'] {
+  border: 1px solid var(--pw-edge);
+  outline: 1px solid var(--pw-wash);
+  outline-offset: -5px;
+  background-image: repeating-conic-gradient(from -58deg at 50% 100%,var(--pw-wash) 0 2deg, transparent 3deg 13deg);
+  background-position: center bottom;
+  background-size: 6rem 1rem;
+  background-repeat: no-repeat;
+}
+
+[data-theme='abyssal-deco'] [data-sidebar='menu-button'][data-active='true'],
+[data-theme='abyssal-deco'] [data-sidebar='menu-sub-button'][data-active='true'],
+[data-theme='abyssal-deco'] [data-slot='tabs-trigger'][data-state='active'],
+[data-theme='abyssal-deco'] [data-slot='table-row'][data-state='selected'] > td:first-child {
+  background-image: var(--pw-marker);
+  color: var(--foreground);
+}
+
+[data-theme='abyssal-deco'] [data-slot='table-head'] {
+  background-image: var(--pw-pattern);
+  border-bottom: 1px solid var(--pw-edge);
+}
+
+[data-theme='abyssal-deco'] [data-slot='button'][data-variant='default'] {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+[data-theme='abyssal-deco'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 2px 4px var(--pw-wash));
+  background-color: color-mix(in oklab, var(--primary) 94%, var(--primary-foreground));
+}
+
+[data-theme='abyssal-deco'] [data-slot='button'][data-variant='destructive'] {
+  color: var(--destructive-foreground);
+  background-color: var(--destructive);
+}
+
+[data-theme='abyssal-deco'] [data-slot='button'][data-variant='default'] {
+  background-image: linear-gradient(45deg, var(--primary-foreground) 4px, transparent 4px), linear-gradient(225deg, var(--primary-foreground) 4px, transparent 4px);
+  letter-spacing: 0.045em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme='abyssal-deco'] [data-slot='theme-art']::after {
+    animation: var(--pw-reveal) 1.8s ease-out;
+  }
+}
+
+@keyframes abyssal-deco-reveal {
+  from { opacity: 0; transform: translateY(3%); }
+}

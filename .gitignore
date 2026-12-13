@@ -1,0 +1,10 @@
+.env*
+!.env.example
+node_modules/
+dist/
+.output/
+test-results/
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
+.state/

@@ -1,0 +1,219 @@
+[data-theme='periapsis-burn'] {
+  --background: oklch(0.956 0.019 241);
+  --foreground: oklch(0.209 0.032 223);
+  --card: oklch(0.992 0.006 241);
+  --card-foreground: oklch(0.209 0.032 223);
+  --popover: oklch(0.998 0.002 241);
+  --popover-foreground: oklch(0.209 0.032 223);
+  --primary: oklch(0.444 0.119 54);
+  --primary-foreground: oklch(0.997 0.003 223);
+  --secondary: oklch(0.89 0.059 22);
+  --secondary-foreground: oklch(0.209 0.032 223);
+  --muted: oklch(0.919 0.029 241);
+  --muted-foreground: oklch(0.408 0.047 223);
+  --accent: oklch(0.857 0.071 54);
+  --accent-foreground: oklch(0.209 0.032 223);
+  --destructive: oklch(0.491 0.18 24);
+  --destructive-foreground: oklch(0.997 0.003 223);
+  --success: oklch(0.441 0.083 167);
+  --success-foreground: oklch(0.997 0.003 223);
+  --warning: oklch(0.844 0.14 78);
+  --warning-foreground: oklch(0.209 0.032 223);
+  --success-ink: oklch(0.441 0.083 167);
+  --warning-ink: oklch(0.433 0.101 78);
+  --destructive-ink: oklch(0.491 0.18 24);
+  --chart-1: oklch(0.56 0.152 54);
+  --chart-1-ink: oklch(0.434 0.114 54);
+  --chart-2: oklch(0.68 0.115 167);
+  --chart-2-ink: oklch(0.434 0.08 167);
+  --chart-3: oklch(0.61 0.152 216);
+  --chart-3-ink: oklch(0.434 0.114 216);
+  --chart-4: oklch(0.78 0.152 78);
+  --chart-4-ink: oklch(0.434 0.114 78);
+  --chart-5: oklch(0.62 0.152 24);
+  --chart-5-ink: oklch(0.434 0.114 24);
+  --border: oklch(0.746 0.054 241);
+  --input: oklch(0.625 0.057 241);
+  --ring: oklch(0.444 0.119 54);
+  --sidebar: oklch(0.93 0.034 241);
+  --sidebar-foreground: oklch(0.209 0.032 223);
+  --sidebar-primary: oklch(0.444 0.119 54);
+  --sidebar-primary-foreground: oklch(0.997 0.003 223);
+  --sidebar-accent: oklch(0.841 0.088 22);
+  --sidebar-accent-foreground: oklch(0.209 0.032 223);
+  --sidebar-border: oklch(0.714 0.065 241);
+  --sidebar-ring: oklch(0.444 0.119 54);
+  --shadow-color: oklch(0.268 0.048 241);
+  --font-sans: system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-serif: Georgia, serif;
+  --radius: 0.125rem;
+  --spacing: 0.25rem;
+  --tracking-normal: 0em;
+  --shadow-x: 0px;
+  --shadow-y: 2px;
+  --shadow-blur: 5px;
+  --shadow-spread: -1px;
+  --shadow-opacity: 0.24;
+  --periapsis-burn-shade: color-mix(in oklab, var(--shadow-color) 24%, transparent);
+  --shadow-2xs: 0 1px 0 var(--periapsis-burn-shade);
+  --shadow-xs: 0 1px 1px var(--periapsis-burn-shade);
+  --shadow-sm: 0 2px 2px -1px var(--periapsis-burn-shade);
+  --shadow: 0 2px 2px -1px var(--periapsis-burn-shade);
+  --shadow-md: 0 3px 3px -1px var(--periapsis-burn-shade);
+  --shadow-lg: 0 6px 6px -3px var(--periapsis-burn-shade);
+  --shadow-xl: 0 9px 9px -4px var(--periapsis-burn-shade);
+  --shadow-2xl: 0 14px 14px -7px var(--periapsis-burn-shade);
+}
+
+[data-theme='periapsis-burn'].dark {
+  --background: oklch(0.176 0.027 241);
+  --foreground: oklch(0.938 0.028 223);
+  --card: oklch(0.222 0.036 241);
+  --card-foreground: oklch(0.938 0.028 223);
+  --popover: oklch(0.234 0.033 241);
+  --popover-foreground: oklch(0.938 0.028 223);
+  --primary: oklch(0.823 0.135 54);
+  --primary-foreground: oklch(0.137 0.023 223);
+  --secondary: oklch(0.333 0.066 22);
+  --secondary-foreground: oklch(0.938 0.028 223);
+  --muted: oklch(0.287 0.032 241);
+  --muted-foreground: oklch(0.777 0.053 223);
+  --accent: oklch(0.359 0.076 54);
+  --accent-foreground: oklch(0.938 0.028 223);
+  --destructive: oklch(0.748 0.145 24);
+  --destructive-foreground: oklch(0.137 0.023 223);
+  --success: oklch(0.802 0.133 167);
+  --success-foreground: oklch(0.137 0.023 223);
+  --warning: oklch(0.839 0.147 78);
+  --warning-foreground: oklch(0.137 0.023 223);
+  --success-ink: oklch(0.802 0.133 167);
+  --warning-ink: oklch(0.839 0.147 78);
+  --destructive-ink: oklch(0.748 0.145 24);
+  --chart-1: oklch(0.817 0.133 54);
+  --chart-1-ink: oklch(0.817 0.133 54);
+  --chart-2: oklch(0.788 0.132 167);
+  --chart-2-ink: oklch(0.788 0.132 167);
+  --chart-3: oklch(0.748 0.133 216);
+  --chart-3-ink: oklch(0.748 0.133 216);
+  --chart-4: oklch(0.864 0.133 78);
+  --chart-4-ink: oklch(0.864 0.133 78);
+  --chart-5: oklch(0.763 0.133 24);
+  --chart-5-ink: oklch(0.763 0.133 24);
+  --border: oklch(0.421 0.059 241);
+  --input: oklch(0.578 0.072 241);
+  --ring: oklch(0.823 0.135 54);
+  --sidebar: oklch(0.193 0.041 241);
+  --sidebar-foreground: oklch(0.938 0.028 223);
+  --sidebar-primary: oklch(0.823 0.135 54);
+  --sidebar-primary-foreground: oklch(0.137 0.023 223);
+  --sidebar-accent: oklch(0.339 0.081 22);
+  --sidebar-accent-foreground: oklch(0.938 0.028 223);
+  --sidebar-border: oklch(0.446 0.071 241);
+  --sidebar-ring: oklch(0.823 0.135 54);
+  --shadow-color: oklch(0.084 0.026 241);
+}
+
+/* A gravity assist chart records the approach vector and exhaust plume. */
+[data-theme='periapsis-burn'] {
+  --pw-linework: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cpath fill='none' stroke='black' stroke-width='1' opacity='0.2' d='M42 35V205M77 35V205M112 35V205M147 35V205M182 35V205M217 35V205M252 35V205M287 35V205M322 35V205M357 35V205M392 35V205M427 35V205M22 50H458M22 85H458M22 120H458M22 155H458M22 190H458' /%3E%3Ccircle cx='149' cy='117' r='71' opacity='1' stroke='black' fill='none' stroke-width='2.5' /%3E%3Ccircle cx='149' cy='117' r='85' opacity='0.55' stroke='black' fill='none' stroke-width='2' stroke-dasharray='1 6'/%3E%3Cpath opacity='0.72' d='M178 53A71 71 0 0 0 127 184Q79 94 178 53Z'/%3E%3Cpath fill='none' stroke='black' stroke-width='2' opacity='0.56' d='M132 50Q56 121 143 186M153 47Q83 120 160 188M168 48Q115 128 176 182M181 55Q149 112 190 175M198 66Q182 111 206 159' /%3E%3Cpath fill='none' stroke='black' stroke-width='2' opacity='1' d='M14 229Q16 98 213 110T463 18M33 104H55M44 93V115M321 182H344M333 171V193M391 71V153H449' /%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' opacity='0.6' d='M23 223Q59 120 217 119T467 53' stroke-dasharray='6 5'/%3E%3C/svg%3E");
+  --pw-inlay: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cpath opacity='1' d='M308 102L353 68L329 119L324 101ZM304 108L320 104L325 121L239 154ZM336 124L344 107L354 110Z'/%3E%3Cpath fill='none' stroke='black' stroke-width='2.3' opacity='1' d='M302 132L198 184M286 128L209 160M353 69L377 28H416' /%3E%3Ccircle cx='149' cy='117' r='5' opacity='1'  /%3E%3Ccircle cx='149' cy='117' r='14' opacity='1' stroke='black' fill='none' stroke-width='2' /%3E%3Ccircle cx='423' cy='28' r='6' opacity='1' stroke='black' fill='none' stroke-width='3' /%3E%3Ccircle cx='391' cy='153' r='4' opacity='1'  /%3E%3C/svg%3E");
+  --pw-paint: linear-gradient(105deg,var(--foreground),var(--muted-foreground));
+  --pw-glint: var(--primary);
+  --pw-faint: color-mix(in oklab, var(--primary) 8%, transparent);
+  --pw-wash: color-mix(in oklab, var(--primary) 18%, transparent);
+  --pw-edge: var(--primary);
+  --pw-pattern: linear-gradient(var(--pw-faint) 1px, transparent 1px), linear-gradient(90deg,var(--pw-faint) 1px, transparent 1px);
+  --pw-marker: linear-gradient(90deg, var(--primary) 4px, var(--pw-faint) 4px), linear-gradient(0deg, var(--border) 1px, transparent 1px);
+  --pw-reveal: periapsis-burn-reveal;
+}
+
+[data-theme='periapsis-burn'] [data-slot='theme-art'] {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  pointer-events: none;
+}
+
+[data-theme='periapsis-burn'] [data-slot='theme-art']::before,
+[data-theme='periapsis-burn'] [data-slot='theme-art']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  mask: var(--pw-linework) center / contain no-repeat;
+  background: var(--pw-paint);
+}
+
+[data-theme='periapsis-burn'] [data-slot='theme-art']::after {
+  mask-image: var(--pw-inlay);
+  background: var(--pw-glint);
+}
+
+[data-theme='periapsis-burn'] [data-sidebar='sidebar'],
+[data-theme='periapsis-burn'] [data-slot='sidebar-inset'] > header {
+  background-image: var(--pw-pattern);
+  border-color: var(--pw-edge);
+}
+
+[data-theme='periapsis-burn'] [data-slot='page-header'] h1,
+[data-theme='periapsis-burn'] [data-slot='card-title'] {
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+}
+
+[data-theme='periapsis-burn'] [data-slot='card'] {
+  background-image: repeating-linear-gradient(125deg,var(--primary) 0 5px,transparent 5px 9px);
+  background-position: top right;
+  background-size: 4rem 5px;
+  background-repeat: no-repeat;
+  border-radius: 0.2rem;
+}
+
+[data-theme='periapsis-burn'] [data-sidebar='menu-button'][data-active='true'],
+[data-theme='periapsis-burn'] [data-sidebar='menu-sub-button'][data-active='true'],
+[data-theme='periapsis-burn'] [data-slot='tabs-trigger'][data-state='active'],
+[data-theme='periapsis-burn'] [data-slot='table-row'][data-state='selected'] > td:first-child {
+  background-image: var(--pw-marker);
+  color: var(--foreground);
+}
+
+[data-theme='periapsis-burn'] [data-slot='table-head'] {
+  background-image: var(--pw-pattern);
+  border-bottom: 1px solid var(--pw-edge);
+}
+
+[data-theme='periapsis-burn'] [data-slot='button'][data-variant='default'] {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+[data-theme='periapsis-burn'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 2px 4px var(--pw-wash));
+  background-color: color-mix(in oklab, var(--primary) 94%, var(--primary-foreground));
+}
+
+[data-theme='periapsis-burn'] [data-slot='button'][data-variant='destructive'] {
+  color: var(--destructive-foreground);
+  background-color: var(--destructive);
+}
+
+[data-theme='periapsis-burn'] [data-sidebar='sidebar'],
+[data-theme='periapsis-burn'] [data-slot='sidebar-inset'] > header,
+[data-theme='periapsis-burn'] [data-slot='table-head'] {
+  background-size: 24px 24px;
+}
+
+[data-theme='periapsis-burn'] [data-slot='button'][data-variant='default'] {
+  font-family: var(--font-mono);
+  border-bottom: 3px solid var(--foreground);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme='periapsis-burn'] [data-slot='theme-art']::after {
+    animation: var(--pw-reveal) 1.8s ease-out;
+  }
+}
+
+@keyframes periapsis-burn-reveal {
+  from { opacity: 0; transform: translate(-3%, 3%); }
+}

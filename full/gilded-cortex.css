@@ -1,0 +1,211 @@
+[data-theme='gilded-cortex'] {
+  --background: oklch(0.953 0.011 77);
+  --foreground: oklch(0.218 0.006 77);
+  --card: oklch(0.991 0.008 77);
+  --card-foreground: oklch(0.218 0.006 77);
+  --popover: oklch(0.995 0.008 77);
+  --popover-foreground: oklch(0.218 0.006 77);
+  --primary: oklch(0.442 0.108 76);
+  --primary-foreground: oklch(0.998 0.002 77);
+  --secondary: oklch(0.858 0.019 77);
+  --secondary-foreground: oklch(0.218 0.006 77);
+  --muted: oklch(0.905 0.014 77);
+  --muted-foreground: oklch(0.414 0.015 77);
+  --accent: oklch(0.884 0.063 74);
+  --accent-foreground: oklch(0.218 0.006 77);
+  --destructive: oklch(0.47 0.165 23);
+  --destructive-foreground: oklch(0.998 0.002 77);
+  --destructive-ink: oklch(0.414 0.147 23);
+  --success: oklch(0.47 0.109 136);
+  --success-foreground: oklch(0.998 0.002 77);
+  --success-ink: oklch(0.414 0.097 136);
+  --warning: oklch(0.47 0.141 84);
+  --warning-foreground: oklch(0.998 0.002 77);
+  --warning-ink: oklch(0.414 0.125 84);
+  --border: oklch(0.754 0.017 77);
+  --input: oklch(0.615 0.022 77);
+  --ring: oklch(0.442 0.108 76);
+  --chart-1: oklch(0.547 0.145 78);
+  --chart-1-ink: oklch(0.411 0.113 78);
+  --chart-2: oklch(0.547 0.145 34);
+  --chart-2-ink: oklch(0.411 0.113 34);
+  --chart-3: oklch(0.547 0.145 136);
+  --chart-3-ink: oklch(0.411 0.113 136);
+  --chart-4: oklch(0.547 0.145 216);
+  --chart-4-ink: oklch(0.411 0.113 216);
+  --chart-5: oklch(0.547 0.145 312);
+  --chart-5-ink: oklch(0.411 0.113 312);
+  --sidebar: oklch(0.922 0.014 77);
+  --sidebar-foreground: oklch(0.218 0.006 77);
+  --sidebar-primary: oklch(0.442 0.108 76);
+  --sidebar-primary-foreground: oklch(0.998 0.002 77);
+  --sidebar-accent: oklch(0.844 0.065 74);
+  --sidebar-accent-foreground: oklch(0.218 0.006 77);
+  --sidebar-border: oklch(0.733 0.02 77);
+  --sidebar-ring: oklch(0.442 0.108 76);
+  --shadow-color: oklch(0.25 0.006 77);
+  --font-sans: 'Arial Narrow', system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-serif: Georgia, serif;
+  --radius: 0rem;
+  --shadow-x: 0px;
+  --shadow-y: 3px;
+  --shadow-blur: 10px;
+  --shadow-spread: -3px;
+  --shadow-opacity: 0.16;
+  --shadow-2xs: 0 1px 1px color-mix(in oklab, var(--shadow-color) 8%, transparent);
+  --shadow-xs: 0 1px 3px color-mix(in oklab, var(--shadow-color) 12%, transparent);
+  --shadow-sm: 0 2px 6px -2px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow: 0 3px 10px -3px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow-md: 0 5px 14px -4px color-mix(in oklab, var(--shadow-color) 24%, transparent);
+  --shadow-lg: 0 8px 18px -5px color-mix(in oklab, var(--shadow-color) 28%, transparent);
+  --shadow-xl: 0 12px 28px -6px color-mix(in oklab, var(--shadow-color) 34%, transparent);
+  --shadow-2xl: 0 18px 45px -8px color-mix(in oklab, var(--shadow-color) 42%, transparent);
+  --tracking-normal: 0.01em;
+  --spacing: 0.25rem;
+}
+
+[data-theme='gilded-cortex'].dark {
+  --background: oklch(0.17 0.011 77);
+  --foreground: oklch(0.952 0.006 77);
+  --card: oklch(0.229 0.008 77);
+  --card-foreground: oklch(0.952 0.006 77);
+  --popover: oklch(0.245 0.008 77);
+  --popover-foreground: oklch(0.952 0.006 77);
+  --primary: oklch(0.823 0.139 76);
+  --primary-foreground: oklch(0.145 0.002 77);
+  --secondary: oklch(0.337 0.019 77);
+  --secondary-foreground: oklch(0.952 0.006 77);
+  --muted: oklch(0.281 0.014 77);
+  --muted-foreground: oklch(0.781 0.015 77);
+  --accent: oklch(0.342 0.063 74);
+  --accent-foreground: oklch(0.952 0.006 77);
+  --destructive: oklch(0.762 0.165 23);
+  --destructive-foreground: oklch(0.145 0.002 77);
+  --destructive-ink: oklch(0.805 0.147 23);
+  --success: oklch(0.762 0.109 136);
+  --success-foreground: oklch(0.145 0.002 77);
+  --success-ink: oklch(0.805 0.097 136);
+  --warning: oklch(0.762 0.141 84);
+  --warning-foreground: oklch(0.145 0.002 77);
+  --warning-ink: oklch(0.805 0.125 84);
+  --border: oklch(0.418 0.017 77);
+  --input: oklch(0.576 0.022 77);
+  --ring: oklch(0.823 0.139 76);
+  --chart-1: oklch(0.775 0.145 78);
+  --chart-1-ink: oklch(0.805 0.113 78);
+  --chart-2: oklch(0.775 0.145 34);
+  --chart-2-ink: oklch(0.805 0.113 34);
+  --chart-3: oklch(0.775 0.145 136);
+  --chart-3-ink: oklch(0.805 0.113 136);
+  --chart-4: oklch(0.775 0.145 216);
+  --chart-4-ink: oklch(0.805 0.113 216);
+  --chart-5: oklch(0.775 0.145 312);
+  --chart-5-ink: oklch(0.805 0.113 312);
+  --sidebar: oklch(0.145 0.014 77);
+  --sidebar-foreground: oklch(0.952 0.006 77);
+  --sidebar-primary: oklch(0.823 0.139 76);
+  --sidebar-primary-foreground: oklch(0.145 0.002 77);
+  --sidebar-accent: oklch(0.32 0.065 74);
+  --sidebar-accent-foreground: oklch(0.952 0.006 77);
+  --sidebar-border: oklch(0.406 0.02 77);
+  --sidebar-ring: oklch(0.823 0.139 76);
+  --shadow-color: oklch(0.078 0.006 77);
+}
+
+/* Fractured cortical plates and interleaved signal traces. */
+[data-theme='gilded-cortex'] {
+  --pw-linework: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cpath fill='none' stroke='black' stroke-width='2.4' opacity='1' d='M197 213L186 175L155 144L143 93L160 54L203 26L270 24L312 53L328 87L323 111L341 142L323 149L319 161L310 166L316 177L307 198L266 194L252 218Z' /%3E%3Cpath opacity='0.58' d='M145 93L172 113L158 141ZM158 141L204 136L186 172ZM190 177L207 139L251 183ZM192 180L253 189L248 215L200 209ZM254 128L298 126L311 158ZM258 137L309 184L265 184ZM322 116L337 139L315 146ZM299 66L323 87L308 109Z'/%3E%3Cpath fill='none' stroke='black' stroke-width='1.5' opacity='0.7' d='M37 111H115L159 73M88 167H154L189 131M76 54H135L172 88M58 92H109L165 144M313 53H401L426 78M328 87H387M340 141H397L428 110M313 176H418' /%3E%3Ccircle cx='38' cy='111' r='7' opacity='1' stroke='black' fill='none' stroke-width='2' /%3E%3Ccircle cx='425' cy='78' r='5' opacity='1'  /%3E%3Ccircle cx='89' cy='167' r='6' opacity='1'  /%3E%3Ccircle cx='419' cy='176' r='4' opacity='1' stroke='black' fill='none' stroke-width='2' /%3E%3Ccircle cx='74' cy='54' r='5' opacity='1' stroke='black' fill='none' stroke-width='2' /%3E%3C/svg%3E");
+  --pw-inlay: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cpath opacity='1' d='M159 92L181 54L204 91ZM182 51L225 32L206 86ZM211 86L229 31L255 65ZM233 28L270 31L258 62ZM263 63L275 35L304 55ZM161 96L203 96L194 127ZM211 92L254 71L247 117ZM199 131L208 97L242 120ZM259 71L277 110L252 119ZM263 69L299 62L281 106ZM286 110L304 68L301 108ZM290 119L321 111L309 126Z'/%3E%3Cpath opacity='0.72' d='M114 71L137 31L140 65ZM92 121L138 115L121 141ZM167 32L185 10L195 23ZM338 61L360 80L342 81Z'/%3E%3C/svg%3E");
+  --pw-paint: linear-gradient(125deg,var(--muted-foreground),var(--foreground),var(--primary));
+  --pw-glint: linear-gradient(125deg,var(--primary) 37%, var(--chart-2) 45%,var(--primary) 56%,var(--chart-1));
+  --pw-faint: color-mix(in oklab, var(--primary) 8%, transparent);
+  --pw-wash: color-mix(in oklab, var(--primary) 18%, transparent);
+  --pw-edge: var(--primary);
+  --pw-pattern: conic-gradient(from 213deg at 70% 0, var(--pw-wash),transparent 17deg,var(--pw-faint) 17deg,transparent 48deg);
+  --pw-marker: linear-gradient(120deg, var(--primary) 6px, transparent 6px), linear-gradient(315deg, var(--primary) 9px, transparent 9px),var(--pw-pattern);
+  --pw-reveal: gilded-cortex-reveal;
+}
+
+[data-theme='gilded-cortex'] [data-slot='theme-art'] {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  pointer-events: none;
+}
+
+[data-theme='gilded-cortex'] [data-slot='theme-art']::before,
+[data-theme='gilded-cortex'] [data-slot='theme-art']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  mask: var(--pw-linework) center / contain no-repeat;
+  background: var(--pw-paint);
+}
+
+[data-theme='gilded-cortex'] [data-slot='theme-art']::after {
+  mask-image: var(--pw-inlay);
+  background: var(--pw-glint);
+}
+
+[data-theme='gilded-cortex'] [data-sidebar='sidebar'],
+[data-theme='gilded-cortex'] [data-slot='sidebar-inset'] > header {
+  background-image: var(--pw-pattern);
+  border-color: var(--pw-edge);
+}
+
+[data-theme='gilded-cortex'] [data-slot='page-header'] h1,
+[data-theme='gilded-cortex'] [data-slot='card-title'] {
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+[data-theme='gilded-cortex'] [data-slot='card'] {
+  border-top-color: var(--primary);
+  background-image: linear-gradient(135deg,var(--primary) 11px,transparent 11px), linear-gradient(315deg,var(--pw-wash) 3rem,transparent 3rem), var(--pw-pattern);
+}
+
+[data-theme='gilded-cortex'] [data-sidebar='menu-button'][data-active='true'],
+[data-theme='gilded-cortex'] [data-sidebar='menu-sub-button'][data-active='true'],
+[data-theme='gilded-cortex'] [data-slot='tabs-trigger'][data-state='active'],
+[data-theme='gilded-cortex'] [data-slot='table-row'][data-state='selected'] > td:first-child {
+  background-image: var(--pw-marker);
+  color: var(--foreground);
+}
+
+[data-theme='gilded-cortex'] [data-slot='table-head'] {
+  background-image: var(--pw-pattern);
+  border-bottom: 1px solid var(--pw-edge);
+}
+
+[data-theme='gilded-cortex'] [data-slot='button'][data-variant='default'] {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+[data-theme='gilded-cortex'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 2px 4px var(--pw-wash));
+  background-color: color-mix(in oklab, var(--primary) 94%, var(--primary-foreground));
+}
+
+[data-theme='gilded-cortex'] [data-slot='button'][data-variant='destructive'] {
+  color: var(--destructive-foreground);
+  background-color: var(--destructive);
+}
+
+[data-theme='gilded-cortex'] [data-slot='button'][data-variant='default'] {
+  border-radius: 0;
+  background-image: linear-gradient(135deg, var(--primary-foreground) 5px, transparent 5px), linear-gradient(315deg, var(--primary-foreground) 5px, transparent 5px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme='gilded-cortex'] [data-slot='theme-art']::after {
+    animation: var(--pw-reveal) 1.8s ease-out;
+  }
+}
+
+@keyframes gilded-cortex-reveal {
+  from { background-position: 85% 0; background-size: 360% 100%; }
+  to { background-position: 0 0; background-size: 100% 100%; }
+}

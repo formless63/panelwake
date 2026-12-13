@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Explore eleven original interface themes. Preview light and dark palettes, then copy or download CSS and tweakcn settings.">
+  <title>Panelwake — Theme gallery</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--foreground);
+      font: 15px/1.45 var(--font-sans);
+      font-variant-numeric: tabular-nums;
+      color-scheme: light;
+      --rail: clamp(235px, 20vw, 292px);
+      --gutter: clamp(18px, 3.3vw, 64px);
+      --line: color-mix(in oklab, var(--border) 70%, transparent);
+      --haze: color-mix(in oklab, var(--primary) 12%, transparent);
+      --trace: color-mix(in oklab, var(--chart-1) 12%, transparent);
+    }
+    body.dark { color-scheme: dark }
+    h1, h2, p { margin: 0 }
+    button, textarea { font: inherit; color: inherit }
+    button, #examples {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      border: 1px solid transparent; border-radius: var(--radius);
+      background: transparent; font-size: 14px; font-weight: 600;
+      min-height: 40px; cursor: pointer; padding: 6px 12px;
+      -webkit-tap-highlight-color: transparent;
+    }
+    button:hover, #examples:hover { background-color: var(--accent); color: var(--accent-foreground) }
+    button:focus-visible, a:focus-visible, textarea:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px }
+    button:disabled { cursor: default; opacity: .55 }
+    .icon { display: block; width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linejoin: round; stroke-linecap: round }
+    .icon-button { padding: 8px; width: 40px }
+    .row { display: flex; align-items: center; gap: 8px }
+    .apart { justify-content: space-between }
+    .micro { font: 600 11px/1.35 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted-foreground) }
+    .solid { background: var(--primary); color: var(--primary-foreground); box-shadow: var(--shadow-sm) }
+    .solid:hover { background-color: color-mix(in oklab, var(--primary), var(--primary-foreground) 9%); color: var(--primary-foreground) }
+    .outline { border-color: var(--border); background-color: var(--card) }
+    .shell { display: grid; grid-template-columns: var(--rail) minmax(0,1fr); min-height: 100svh }
+    aside {
+      position: sticky; top: 0; height: 100dvh; overflow-y: auto; scrollbar-width: thin;
+      background-color: var(--sidebar); color: var(--sidebar-foreground);
+      border-right: 1px solid var(--sidebar-border);
+    }
+    .brand {
+      padding: 0 21px; min-height: 72px; gap: 11px;
+      font: 760 23px/1 system-ui,sans-serif; letter-spacing: -.055em;
+    }
+    .brand svg { width: 34px; height: 34px; color: var(--primary) }
+    .rail-label { margin: 14px 20px 11px }
+    #themes { display: grid; padding: 0 10px 14px; gap: 4px }
+    #themes button {
+      justify-content: flex-start; gap: 11px; padding: 5px 8px;
+      min-height: clamp(46px, 6.65dvh, 66px); text-align: left;
+      font: 550 13px/1.2 system-ui, sans-serif;
+    }
+    #themes button:hover, #themes button[aria-pressed=true] {
+      background-color: var(--sidebar-accent); color: var(--sidebar-accent-foreground);
+    }
+    #themes button[aria-pressed=true] { border-color: var(--sidebar-ring); font-weight: 750 }
+    #themes button[aria-pressed=true]::after {
+      content: ''; background-color: currentColor; width: 6px; height: 6px;
+      border-radius: 50%; margin-left: auto; flex: none;
+    }
+    .thumbnail { display: block; width: clamp(52px, 5vw, 74px); aspect-ratio: 2; overflow: hidden; flex: none; border-radius: 4px }
+    main { position: relative; min-width: 0 }
+    .toolbar {
+      min-height: 72px; padding: 12px var(--gutter); border-bottom: 1px solid var(--line);
+      position: relative; isolation: isolate; background-color: var(--background);
+    }
+    .toolbar > div { position: relative }
+    #examples { color: var(--primary); text-decoration: none; border-color: currentColor }
+    .foot a { color: inherit; text-underline-offset: 3px }
+    #position { font: 600 13px var(--font-mono); color: var(--muted-foreground); min-width: 7ch; text-align: center }
+    .workspace { margin: auto; max-width: 1520px; padding: 0 var(--gutter) 22px }
+    .hero {
+      display: grid; grid-template-columns: minmax(0, .93fr) minmax(0, 1.25fr);
+      align-items: center; gap: 12px; padding: clamp(24px,4.8vh,64px) 0;
+      container-type: inline-size;
+    }
+    .kicker { color: var(--primary); display: flex; gap: 10px; align-items: center }
+    .kicker::before { content: ''; width: 26px; height: 2px; background-color: currentColor }
+    .hero h1 {
+      font-size: clamp(38px, 7.3cqw, 102px); font-weight: 680;
+      line-height: .99; letter-spacing: -.055em; margin: 16px 0 26px;
+      white-space: nowrap;
+    }
+    .hero h1 span { display: block }
+    .hero h1 span + span { color: var(--primary) }
+    .hero-actions { flex-wrap: wrap }
+    #open-code { min-height: 46px; padding: 10px 19px }
+    .viewport {
+      position: relative; display: grid; align-items: center; isolation: isolate;
+      background: radial-gradient(ellipse, var(--trace), transparent 74%);
+      min-width: 0;
+    }
+    .viewport::before {
+      content: ''; position: absolute; inset: 0; z-index: -1;
+      background: linear-gradient(90deg, var(--trace) 1px, transparent 1px),
+        linear-gradient(var(--trace) 1px, transparent 1px);
+      background-size: 7.14% 14.28%;
+      mask-image: radial-gradient(ellipse, black 10%, transparent 75%);
+    }
+    #art { position: relative; aspect-ratio: 2; width: 100% }
+    #art [data-slot=theme-art] { display: block; width: 100%; height: 100% }
+    .corners { position: absolute; inset: 0; pointer-events: none; color: var(--muted-foreground); opacity: .65 }
+    .corners::before, .corners::after {
+      position: absolute; inset: 0; content: '';
+      border: solid currentColor; border-width: 1px 0;
+      mask-image: linear-gradient(90deg, black 11px, transparent 11px calc(100% - 11px), black calc(100% - 11px));
+    }
+    .corners::after {
+      border-width: 0 1px;
+      mask-image: linear-gradient(black 11px, transparent 11px calc(100% - 11px), black calc(100% - 11px));
+    }
+    .section-label { margin: 8px 0 13px }
+    .divider { flex: 1; height: 1px; background: var(--line); margin-left: 10px }
+    .specimen { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(290px, 1fr); gap: 16px }
+    article {
+      background-color: var(--card); color: var(--card-foreground); min-width: 0;
+      border: 1px solid var(--border); border-radius: var(--radius);
+      box-shadow: var(--shadow-sm); padding: clamp(14px,1.6vw,26px);
+    }
+    h2 { font-size: 17px; line-height: 1.3; font-weight: 650; letter-spacing: -.02em }
+    .segmented { display: flex; gap: 3px; border-radius: var(--radius); background: var(--muted); padding: 3px }
+    .segmented button { font-size: 12px; min-height: 30px; padding: 3px 10px; color: var(--muted-foreground) }
+    .segmented button[aria-pressed=true] { background-color: var(--card); color: var(--card-foreground); box-shadow: var(--shadow-sm) }
+    #reading { font-size: 30px; line-height: 1; letter-spacing: -.045em }
+    .metric { margin: 13px 0 8px; align-items: baseline }
+    .metric small { color: var(--muted-foreground) }
+    #sample-time { margin-left: auto; letter-spacing: .035em }
+    #trace { width: 100%; height: 122px; display: block; overflow: visible }
+    .axis { margin-top: 8px; letter-spacing: 0; font-size: 10px }
+    .status { color: var(--success-ink); font-size: 12px; font-weight: 600 }
+    .status::before { content: ''; display: inline-block; width: 7px; height: 7px; background: currentColor; border-radius: 50%; margin-right: 6px }
+    table { border-spacing: 0; width: 100%; margin-top: 16px; font-size: 13px }
+    th { text-align: left; padding: 8px 6px }
+    th:last-child, td:last-child { text-align: right }
+    td { border-top: 1px solid var(--line); padding: 6px; font: 500 12px var(--font-mono) }
+    td:first-child { padding-left: 0 }
+    tr[data-state=selected] { background-color: var(--muted) }
+    tr:hover { background-color: var(--accent); color: var(--accent-foreground) }
+    td button { padding: 5px 9px; width: 100%; justify-content: flex-start; font: 600 13px var(--font-sans) }
+    .wave { display: block; width: 100%; min-width: 35px; height: 24px }
+    .palette { display: grid; gap: 8px; grid-template-columns: repeat(8, minmax(0,1fr)); margin: 0 0 24px }
+    .palette button { display: grid; justify-content: stretch; gap: 6px; font-size: 11px; text-align: left; padding: 0; color: var(--muted-foreground); font-weight: 500 }
+    .swatch { height: 30px; border: 1px solid var(--line); border-radius: var(--radius) }
+    .palette button:hover { background: transparent; color: var(--foreground) }
+    .palette button:hover .swatch { border-color: var(--foreground) }
+    .palette-title { margin-top: 26px }
+    .foot { color: var(--muted-foreground); border-top: 1px solid var(--line); padding-top: 12px; font-size: 12px }
+    dialog {
+      background: var(--popover); color: var(--popover-foreground);
+      border: 1px solid var(--border); border-radius: var(--radius); padding: 20px;
+      width: min(780px, 95vw); max-height: 94dvh; box-shadow: var(--shadow-xl);
+    }
+    dialog::backdrop { background: rgb(0 0 0 / 60%); backdrop-filter: blur(5px) }
+    #source { display: block; width: 100%; resize: vertical; height: min(46dvh, 520px); padding: 14px; white-space: pre; font: 13px/1.6 var(--font-mono); background: var(--background); color: var(--foreground); border: 1px solid var(--border); border-radius: var(--radius) }
+    #formats { width: fit-content; margin: 12px 0 }
+    #format-note { font-size: 13px; color: var(--muted-foreground); margin-bottom: 12px }
+    .exports { justify-content: flex-end; margin-top: 16px; flex-wrap: wrap }
+    #feedback { color: var(--success-ink); margin-right: auto; font-size: 13px }
+    #notice { font-size: 12px; letter-spacing: normal; text-transform: none }
+    #fallback { background: var(--card); border: 1px solid var(--border); padding: 6px; color: var(--card-foreground); max-width: 100%; width: 100%; margin-bottom: 12px }
+    @media (width < 1080px) {
+      .specimen { grid-template-columns: minmax(0, 1fr) minmax(265px, .8fr); gap: 12px }
+      .hero h1 { font-size: 7cqw }
+      .palette { grid-template-columns: repeat(4,minmax(0,1fr)) }
+      #duration button { padding: 5px 8px }
+    }
+    @media (width < 930px) {
+      .shell { display: block }
+      aside { height: auto; position: relative; border-right: none; border-bottom: 1px solid var(--line) }
+      .brand { min-height: 56px; padding: 0 14px; font-size: 20px; gap: 6px }
+      .brand svg { width: 28px; height: 28px }
+      .rail-label { display: none }
+      #themes { display: flex; overflow-x: auto; padding: 5px 12px 10px; gap: 6px; scroll-padding: 12px; scrollbar-width: thin }
+      #themes button { flex: none; padding: 5px 10px; gap: 7px; min-height: 44px; border-color: var(--line) }
+      .thumbnail { width: 52px }
+      .toolbar { min-height: 50px; padding: 6px var(--gutter) }
+      .toolbar .micro { display: none }
+      .hero { padding: 22px 0 }
+      .hero h1 { font-size: 7.7cqw }
+    }
+    @media (width < 705px) {
+      .specimen { grid-template-columns: 1fr }
+      .hero { display: flex; flex-direction: column-reverse; gap: 16px; padding: 18px 0 }
+      .viewport { width: min(100%,400px) }
+      .hero-copy { width: 100% }
+      .hero h1 { font-size: clamp(30px, 9.7cqw, 44px); margin: 9px 0 14px }
+      .hero h1 span { display: inline }
+      .hero-actions { gap: 10px }
+      .toolbar .row { gap: 2px }
+      .toolbar { padding-inline: 10px }
+      .palette { gap: 14px 8px }
+      .palette button { font-size: 10px }
+      .foot { flex-wrap: wrap }
+      #trace { height: 108px }
+      .exports { gap: 8px }
+      #feedback { width: 100% }
+      #feedback:empty { display:none }
+      dialog { padding: 14px }
+    }
+    @media (width < 380px) {
+      #mode-label, #examples .icon { display: none }
+      #mode, #examples { padding-inline: 8px }
+      .hero-actions button { padding-inline: 9px }
+      #duration button { padding-inline: 5px }
+      .palette { grid-template-columns: repeat(3,minmax(0,1fr)) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      #art.reveal { animation: unveil .8s ease-out }
+      @keyframes unveil { from { clip-path: inset(0 100% 0 0); opacity: .2 } to { clip-path: inset(0); opacity: 1 } }
+    }
+  </style>
+  <style id="theme-sheet"></style>
+</head>
+<body class="dark">
+  <div class="shell" data-slot="sidebar-wrapper">
+    <aside data-sidebar="sidebar">
+      <div class="brand row">
+        <svg viewBox="0 0 36 36" fill="currentColor" aria-hidden="true">
+          <path d="M2 6h23L15 16H2zM2 19h15L32 4v10L16 30H2l8-8H2z"/>
+          <path d="M21 30l11-11v11z" fill="var(--sidebar-foreground)"/>
+        </svg>
+        Panelwake
+      </div>
+      <div class="micro rail-label row apart"><span>Collection</span><span id="total"></span></div>
+      <nav id="themes" aria-label="Themes"></nav>
+    </aside>
+    <main data-slot="sidebar-inset">
+      <header class="toolbar row apart">
+        <div class="row">
+          <button id="prev" class="icon-button outline" aria-label="Previous theme" title="Previous theme (←)" data-icon="left"></button>
+          <span id="position"></span>
+          <button id="next" class="icon-button outline" aria-label="Next theme" title="Next theme (→)" data-icon="right"></button>
+        </div>
+        <div class="row">
+          <a class="outline" id="examples" data-icon="grid" href="examples/">Examples</a>
+          <button class="outline" id="mode"><span id="mode-label"></span></button>
+        </div>
+      </header>
+      <div class="workspace">
+        <section class="hero" aria-labelledby="title">
+          <div class="hero-copy" data-slot="page-header">
+            <div class="micro kicker">Interface theme</div>
+            <h1 id="title" aria-live="polite" aria-atomic="true"></h1>
+            <div class="hero-actions row">
+              <button id="open-code" class="solid" data-slot="button" data-variant="default" data-icon="code">Get CSS</button>
+              <button id="replay" data-icon="replay">Replay</button>
+            </div>
+          </div>
+          <div class="viewport" aria-hidden="true"><div id="art"></div><div class="corners"></div></div>
+        </section>
+        <div class="section-label micro row">Sample telemetry <span class="divider"></span></div>
+        <section class="specimen" aria-label="Interactive preview">
+          <article data-slot="card">
+            <div class="row apart">
+              <h2 id="channel-title" data-slot="card-title"></h2>
+              <div class="segmented" id="duration" role="group" aria-label="Time range">
+                <button data-slot="tabs-trigger">1h</button>
+                <button data-slot="tabs-trigger">6h</button>
+                <button data-slot="tabs-trigger">24h</button>
+              </div>
+            </div>
+            <div class="row metric"><strong id="reading"></strong><small>Mbps</small><span class="micro" id="sample-time"></span></div>
+            <svg id="trace" viewBox="0 0 500 120" preserveAspectRatio="none" role="img" aria-label="Throughput">
+              <defs>
+                <linearGradient id="wash" x2="0" y2="1">
+                  <stop id="fill-color" stop-opacity=".4"/><stop offset="1" stop-color="transparent"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 15H500M0 49H500M0 83H500M0 117H500" stroke="var(--border)" fill="none" stroke-dasharray="3 5"/>
+              <path id="area" fill="url(#wash)"/>
+              <path id="line" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+              <path id="cursor" stroke="var(--muted-foreground)" stroke-dasharray="2 3"/>
+              <circle id="point" r="4.5" stroke-width="2" stroke="var(--card)"/>
+            </svg>
+            <div class="row apart axis micro" id="axis" aria-hidden="true"></div>
+          </article>
+          <article data-slot="card">
+            <div class="row apart"><h2 data-slot="card-title">Channels</h2><span class="status">Online</span></div>
+            <table aria-label="Select a channel to plot">
+              <thead class="micro"><tr>
+                <th data-slot="table-head">Signal</th>
+                <th data-slot="table-head">Trend</th>
+                <th data-slot="table-head">Mbps</th>
+              </tr></thead>
+              <tbody id="channels" data-slot="table-body"></tbody>
+            </table>
+          </article>
+        </section>
+        <section aria-label="Palette">
+          <div class="section-label palette-title micro row apart">Palette<span class="divider"></span><span id="notice" role="status">Click to copy</span></div>
+          <input id="fallback" readonly hidden aria-label="Selected color value">
+          <div class="palette" id="palette"></div>
+        </section>
+        <footer class="foot row apart"><span>Panelwake &nbsp; / &nbsp; <a href="LICENSE">MIT License</a></span><span>CSS &amp; tweakcn</span></footer>
+      </div>
+    </main>
+  </div>
+  <dialog id="code" aria-labelledby="code-title">
+    <div class="row apart"><h2 id="code-title"></h2><button id="close-code" class="icon-button" aria-label="Close" data-icon="close"></button></div>
+    <div id="formats" role="group" aria-label="Export format" class="segmented">
+      <button data-format="full" data-slot="tabs-trigger">Full CSS</button>
+      <button data-format="tweakcn" data-slot="tabs-trigger">tweakcn</button>
+    </div>
+    <p id="format-note"></p>
+    <textarea id="source" readonly spellcheck="false" aria-label="Theme CSS"></textarea>
+    <div class="row exports">
+      <span id="feedback" role="status"></span>
+      <button class="outline" id="copy" data-icon="copy">Copy</button>
+      <button class="solid" id="download" data-icon="download" data-slot="button" data-variant="default">Download</button>
+    </div>
+  </dialog>
+  <script>
+    const themes = /*PANELWAKE_DATA*/;
+    const el = id => document.getElementById(id);
+    const node = (tag, text) => {
+      const item = document.createElement(tag);
+      if (text !== undefined) item.textContent = text;
+      return item;
+    };
+    const icons = {
+      grid: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+      left: 'M19 12H5m7-7-7 7 7 7',
+      right: 'M5 12h14m-7-7 7 7-7 7',
+      code: 'M7 6l-6 6 6 6m10-12 6 6-6 6M14 4l-4 16',
+      replay: 'M4 4v6h6M4 10a8.3 8.3 0 1 1 1 7',
+      moon: 'M20 15A9 9 0 0 1 9 4a8.7 8.7 0 1 0 11 11Z',
+      sun: 'M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5',
+      copy: 'M9 8h11v13H9zM5 16H3V3h11v2',
+      download: 'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',
+      close: 'M6 6l12 12M6 18 18 6'
+    };
+    function icon(name) {
+      const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+      const path = document.createElementNS(svg.namespaceURI,'path');
+      svg.setAttribute('class','icon');
+      svg.setAttribute('viewBox','0 0 24 24');
+      svg.setAttribute('aria-hidden','true');
+      path.setAttribute('d',icons[name]);
+      svg.append(path);
+      return svg;
+    }
+    document.querySelectorAll('[data-icon]').forEach(button => button.prepend(icon(button.dataset.icon)));
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    let current = -1;
+    let dark = new URLSearchParams(location.search).get('mode') !== 'light';
+    let format = 'full';
+    const number = n => String(n).padStart(2,'0');
+    function art() {
+      const graphic = node('div');
+      graphic.dataset.slot = 'theme-art';
+      graphic.setAttribute('aria-hidden','true');
+      return graphic;
+    }
+    // Thumbnails keep their own palette and selectors while the document switches themes.
+    const cards = themes.map((theme, index) => {
+      const button = node('button');
+      button.dataset.slug = theme.slug;
+      button.dataset.sidebar = 'menu-button';
+      const preview = node('span');
+      preview.className = 'thumbnail';
+      preview.setAttribute('aria-hidden','true');
+      const shadow = preview.attachShadow({mode:'open'});
+      const style = node('style', theme.full + '\n*{box-sizing:border-box}div[data-theme]{display:grid;height:100%;background-color:var(--background);color:var(--foreground)}*::before,*::after,*{animation:none!important;transition:none!important}');
+      const stage = node('div');
+      stage.dataset.theme = theme.slug;
+      stage.append(art());
+      shadow.append(style,stage);
+      button.append(preview,node('span',theme.name));
+      button.onclick = () => select(index);
+      el('themes').append(button);
+      return {button, stage};
+    });
+    el('total').textContent = number(themes.length);
+    function updateMotion() {
+      el('replay').disabled = motion.matches;
+      el('replay').title = motion.matches ? 'Reduced motion enabled' : 'Replay artwork';
+    }
+    motion.addEventListener('change', updateMotion);
+    updateMotion();
+    function play() {
+      const box = el('art');
+      box.classList.remove('reveal');
+      box.replaceChildren(art());
+      if (!motion.matches) {
+        void box.offsetWidth;
+        box.classList.add('reveal');
+      }
+    }
+    el('replay').onclick = play;
+    function updateExamples() {
+      const query = new URLSearchParams({
+        theme: themes[current].slug,
+        page: 'overview',
+        mode: dark ? 'dark' : 'light'
+      });
+      el('examples').href = (location.protocol === 'file:' ? 'examples/index.html?' : 'examples/?') + query;
+    }
+    function setMode() {
+      updateExamples();
+      document.body.classList.toggle('dark', dark);
+      cards.forEach(({stage}) => stage.classList.toggle('dark', dark));
+      const label = dark ? 'Light' : 'Dark';
+      el('mode-label').textContent = label;
+      el('mode').setAttribute('aria-label', 'Switch to ' + label.toLowerCase() + ' mode');
+      el('mode').replaceChildren(icon(dark ? 'sun' : 'moon'),el('mode-label'));
+      clearColor();
+    }
+    el('mode').onclick = () => {
+      dark = !dark;
+      setMode();
+      const url = new URL(location.href);
+      if (url.searchParams.has('mode')) {
+        url.searchParams.set('mode', dark ? 'dark' : 'light');
+        history.replaceState(history.state, '', url);
+      }
+    };
+    // Theme fonts and tracking vary. Keep each word intact at any rail width.
+    function fitTitle() {
+      const title = el('title');
+      title.style.removeProperty('font-size');
+      if (title.scrollWidth > title.clientWidth) {
+        const size = parseFloat(getComputedStyle(title).fontSize);
+        title.style.fontSize = Math.floor(size * title.clientWidth / title.scrollWidth) + 'px';
+      }
+    }
+    window.addEventListener('resize', fitTitle);
+    function select(index, writeHash = true) {
+      current = (index + themes.length) % themes.length;
+      const theme = themes[current];
+      el('theme-sheet').textContent = theme.full;
+      document.body.dataset.theme = theme.slug;
+      updateExamples();
+      document.title = theme.name + ' — Panelwake';
+      el('position').textContent = number(current + 1) + ' / ' + number(themes.length);
+      const [first, ...rest] = theme.name.split(' ');
+      el('title').replaceChildren(node('span', first), ' ', node('span', rest.join(' ')));
+      fitTitle();
+      cards.forEach(({button}, i) => {
+        button.setAttribute('aria-pressed', i === current);
+        button.dataset.active = String(i === current);
+      });
+      const button = cards[current].button;
+      const rail = el('themes');
+      if (rail.scrollWidth > rail.clientWidth) {
+        rail.scrollLeft = button.offsetLeft + (button.offsetWidth - rail.clientWidth) / 2;
+      } else {
+        const aside = rail.parentElement;
+        const delta = button.getBoundingClientRect().top - aside.getBoundingClientRect().top;
+        if (delta < 0 || delta + button.offsetHeight > aside.clientHeight) {
+          aside.scrollTop += delta - (aside.clientHeight - button.offsetHeight) / 2;
+        }
+      }
+      if (writeHash) location.hash = theme.slug;
+      clearColor();
+      play();
+      if (el('code').open) showSource();
+    }
+    function readHash() {
+      const index = themes.findIndex(item => item.slug === location.hash.slice(1));
+      if (current !== Math.max(index, 0)) select(Math.max(index, 0), false);
+    }
+    window.addEventListener('hashchange', readHash);
+    el('prev').onclick = () => select(current - 1);
+    el('next').onclick = () => select(current + 1);
+    document.addEventListener('keydown', event => {
+      if (el('code').open || event.target.matches('input,textarea') || event.altKey || event.metaKey || event.ctrlKey) return;
+      const inNav = el('themes').contains(event.target);
+      if (event.key === 'ArrowRight' || (inNav && event.key === 'ArrowDown')) select(current + 1);
+      else if (event.key === 'ArrowLeft' || (inNav && event.key === 'ArrowUp')) select(current - 1);
+      else if (inNav && event.key === 'Home') select(0);
+      else if (inNav && event.key === 'End') select(themes.length - 1);
+      else return;
+      event.preventDefault();
+      if (inNav) cards[current].button.focus({preventScroll:true});
+    });
+
+    // A deterministic day of sample readings, viewed at three time scales.
+    const series = ['Aurora','Meridian','Cinder'].map((name, index) => {
+      const values = Array.from({length:721}, (_,i) => {
+        const x = i + 37 * index;
+        const noise = Math.sin(x * 175.43) * 9102;
+        return Math.max(4, Math.round(75 - 15 * index + 9 * Math.sin(x / 3.1)
+          + 11 * Math.sin(x / 9) + 14 * Math.sin(x / 28) + 10 * (noise - Math.floor(noise))));
+      });
+      return {name, values, color:'var(--chart-' + (index + 1) + '-ink)'};
+    });
+    let duration = 1;
+    let channel = 0;
+    let points = [];
+    const signals = series.map(({name,values,color}, index) => {
+      const row = node('tr');
+      row.dataset.slot = 'table-row';
+      const selectChannel = node('button');
+      selectChannel.append(icon(['sun','moon','right'][index]),name);
+      selectChannel.firstChild.style.color = color;
+      selectChannel.onclick = () => { channel = index; plot() };
+      const cell = node('td');
+      cell.append(selectChannel);
+      const trend = node('td');
+      const wave = document.createElementNS('http://www.w3.org/2000/svg','svg');
+      wave.setAttribute('class','wave');
+      wave.setAttribute('viewBox','0 0 90 40');
+      wave.setAttribute('preserveAspectRatio','none');
+      wave.setAttribute('aria-hidden','true');
+      const path = document.createElementNS(wave.namespaceURI,'polyline');
+      path.setAttribute('stroke',color);
+      path.setAttribute('stroke-width','1.5');
+      path.setAttribute('vector-effect','non-scaling-stroke');
+      path.setAttribute('fill','none');
+      wave.append(path);
+      trend.append(wave);
+      row.append(cell,trend,node('td',values.at(-1)));
+      el('channels').append(row);
+      return {row,path,selectChannel};
+    });
+    function press(group, index) {
+      [...group.children].forEach((button, i) => {
+        button.dataset.state = index === i ? 'active' : 'inactive';
+        button.setAttribute('aria-pressed', i === index);
+      });
+    }
+    const hours = () => [1,6,24][duration];
+    const time = minutes => number(Math.floor(minutes/60) % 24) + ':' + number(minutes % 60);
+    function inspect(index) {
+      const p = points[index];
+      el('point').setAttribute('cx',p.x);
+      el('point').setAttribute('cy',p.y);
+      el('cursor').setAttribute('d','M' + p.x + ' 0V117');
+      el('sample-time').textContent = time(p.t) + ' UTC';
+      el('reading').textContent = p.value;
+    }
+    function plot() {
+      press(el('duration'), duration);
+      const {name, color} = series[channel];
+      el('channel-title').textContent = name;
+      const count = hours() * 30;
+      const step = [1, 3, 8][duration];
+      signals.forEach(({row,path,selectChannel}, i) => {
+        const samples = series[i].values.slice(-count - 1).filter((_, j) => j % step === 0);
+        const last = samples.length - 1;
+        row.dataset.state = channel === i ? 'selected' : 'inactive';
+        selectChannel.setAttribute('aria-pressed', channel === i);
+        path.setAttribute('points', samples.map((v,j) => (j * 90 / last) + ',' + (40 - v / 3)).join(' '));
+        if (i === channel) {
+          points = samples.map((value,j) => ({
+            x: j * 500 / last, y: 117 - value * .94, value, t: 1440 - 2 * (last - j) * step
+          }));
+        }
+      });
+      const line = 'M' + points.map(p => p.x + ',' + p.y).join(' L');
+      el('line').setAttribute('d',line);
+      el('area').setAttribute('d',line + ' L500,117 H0 Z');
+      el('line').setAttribute('stroke',color);
+      el('point').setAttribute('fill',color);
+      el('fill-color').setAttribute('stop-color',color);
+      const values = points.map(p => p.value);
+      el('trace').setAttribute('aria-label',name + ', ' + hours() + ' hours, ' + Math.min(...values) + ' to ' + Math.max(...values) + ' Mbps');
+      el('axis').replaceChildren(...[4,3,2,1,0].map(n => node('span',time(1440 - hours()*15*n))));
+      inspect(points.length - 1);
+    }
+    [...el('duration').children].forEach((button, i) => {
+      button.onclick = () => { duration = i; plot() };
+    });
+    el('trace').onpointermove = event => {
+      const box = el('trace').getBoundingClientRect();
+      const fraction = Math.max(0,Math.min(1,(event.clientX - box.left) / box.width));
+      inspect(Math.round(fraction * (points.length - 1)));
+    };
+    el('trace').onpointerleave = () => inspect(points.length - 1);
+
+    async function copy(field) {
+      try {
+        await navigator.clipboard.writeText(field.value);
+        return true;
+      } catch {
+        field.hidden = false;
+        field.focus();
+        field.select();
+        try { return document.execCommand('copy') } catch { return false }
+      }
+    }
+    function clearColor() {
+      el('notice').textContent = 'Click to copy';
+      el('fallback').hidden = true;
+    }
+    for (const token of ['Primary','Secondary','Accent','Success','Warning','Destructive','Chart-1','Chart-4']) {
+      const property = '--' + token.toLowerCase();
+      const button = node('button');
+      button.setAttribute('aria-label', 'Copy ' + token + ' color');
+      const chip = node('span');
+      chip.className = 'swatch';
+      chip.style.backgroundColor = 'var(' + property + ')';
+      button.append(chip, token);
+      button.onclick = async () => {
+        const field = el('fallback');
+        field.value = getComputedStyle(document.body).getPropertyValue(property).trim();
+        const copied = await copy(field);
+        el('notice').textContent = copied ? token + ' copied' : 'Copy selected value';
+        if (copied) { field.hidden = true; button.focus({preventScroll:true}) }
+      };
+      el('palette').append(button);
+    }
+    function showSource() {
+      const theme = themes[current];
+      el('code-title').textContent = theme.name;
+      press(el('formats'),format === 'full' ? 0 : 1);
+      el('format-note').textContent = format === 'full'
+        ? 'Set data-theme="' + theme.slug + '" on the wrapper. Add class="dark" for dark mode.'
+        : 'Paste these light and dark tokens into the tweakcn CSS editor. Artwork is in Full CSS.';
+      el('source').value = theme[format];
+      el('source').scrollTop = 0;
+      el('source').scrollLeft = 0;
+      el('feedback').textContent = '';
+    }
+    el('open-code').onclick = () => { showSource(); el('code').showModal() };
+    el('close-code').onclick = () => el('code').close();
+    for (const button of el('formats').children) {
+      button.onclick = () => { format = button.dataset.format; showSource() };
+    }
+    el('copy').onclick = async () => {
+      const copied = await copy(el('source'));
+      el('feedback').textContent = copied ? 'Copied' : 'Copy the selected CSS manually';
+    };
+    el('download').onclick = () => {
+      const link = node('a');
+      link.href = URL.createObjectURL(new Blob([themes[current][format]],{type:'text/css;charset=utf-8'}));
+      link.download = themes[current].slug + (format === 'full' ? '' : '.tweakcn') + '.css';
+      document.body.append(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(link.href),30000);
+    };
+    readHash();
+    setMode();
+    plot();
+  </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+[
+  { "name": "Paragon Relay", "slug": "paragon-relay" },
+  { "name": "Orbit Cathedral", "slug": "orbit-cathedral" },
+  { "name": "Blacksite FM", "slug": "blacksite-fm" },
+  { "name": "Starboard 47", "slug": "starboard-47" },
+  { "name": "Periapsis Burn", "slug": "periapsis-burn" },
+  { "name": "Xeno Visor", "slug": "xeno-visor" },
+  { "name": "Gilded Cortex", "slug": "gilded-cortex" },
+  { "name": "Abyssal Deco", "slug": "abyssal-deco" },
+  { "name": "Phase Chamber", "slug": "phase-chamber" },
+  { "name": "Shrine Circuit", "slug": "shrine-circuit" },
+  { "name": "Iron Uplink", "slug": "iron-uplink" }
+]

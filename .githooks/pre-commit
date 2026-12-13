@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Scan staged files and never print matching content.
+set -eu
+deny="${PUBLISH_GATE_DENYLIST:-$HOME/.config/publish-gate/denylist.txt}"
+patterns='/(home|Users)/[^/[:space:]]+/|-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|[[:alnum:]_.+-]+@[[:alnum:]_.-]+\.[[:alpha:]]{2,}|(api[_-]?key|password|access[_-]?token)[[:space:]]*[:=][[:space:]]*[^[:space:]]{8,}'
+while IFS= read -r -d '' path; do
+  case "${path##*/}" in
+    .env.example) ;;
+    .env*|*.pem|*.key) echo "Private file staged" >&2; exit 1 ;;
+  esac
+  content=$(git show ":$path")
+  if grep -Eiq "$patterns" <<<"$content"; then
+    echo "Possible personal data or secret in staged changes" >&2
+    exit 1
+  fi
+  if [[ -s "$deny" ]] && grep -Fiq -f <(grep -vE '^[[:space:]]*(#|$)' "$deny") <<<"$content"; then
+    echo "Private term in staged changes" >&2
+    exit 1
+  fi
+done < <(git diff --cached --name-only -z --diff-filter=ACMR)

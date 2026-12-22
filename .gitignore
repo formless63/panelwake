@@ -8,3 +8,4 @@ test-results/
 .claude/worktrees/
 CLAUDE.local.md
 .state/
+*.bak-*

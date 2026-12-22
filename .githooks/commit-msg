@@ -1,0 +1,5 @@
+#!/bin/sh
+# kit-hooks-link: run the kit hook first (kit-core git-hooks/commit-msg)
+kit_h=$(git config --global --path core.hooksPath)/commit-msg
+if [ -x "$kit_h" ]; then KIT_HOOK_CHAINED=1 "$kit_h" "$@" || exit $?; fi
+# end kit-hooks-link

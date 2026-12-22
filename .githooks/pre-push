@@ -1,0 +1,5 @@
+#!/bin/sh
+# kit-hooks-link: run the kit hook first (kit-core git-hooks/pre-push)
+kit_h=$(git config --global --path core.hooksPath)/pre-push
+kit_in=$(mktemp) && cat >"$kit_in" && if [ -x "$kit_h" ]; then KIT_HOOK_CHAINED=1 "$kit_h" "$@" <"$kit_in" || { rm -f "$kit_in"; exit 1; }; fi && exec <"$kit_in"; rm -f "$kit_in"
+# end kit-hooks-link

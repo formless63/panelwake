@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# kit-hooks-link: run the kit hook first (kit-core git-hooks/pre-commit)
+kit_h=$(git config --global --path core.hooksPath)/pre-commit
+if [ -x "$kit_h" ]; then KIT_HOOK_CHAINED=1 "$kit_h" "$@" || exit $?; fi
+# end kit-hooks-link
 # Scan staged files and never print matching content.
 set -eu
 deny="${PUBLISH_GATE_DENYLIST:-$HOME/.config/publish-gate/denylist.txt}"

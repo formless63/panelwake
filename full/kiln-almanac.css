@@ -1,0 +1,217 @@
+[data-theme='kiln-almanac'] {
+  --background: oklch(0.953 0.03 62);
+  --foreground: oklch(0.218 0.017 62);
+  --card: oklch(0.988 0.007 62);
+  --card-foreground: oklch(0.218 0.017 62);
+  --popover: oklch(0.992 0.005 62);
+  --popover-foreground: oklch(0.218 0.017 62);
+  --primary: oklch(0.45 0.125 42);
+  --primary-foreground: oklch(0.995 0.003 62);
+  --secondary: oklch(0.858 0.051 62);
+  --secondary-foreground: oklch(0.218 0.017 62);
+  --muted: oklch(0.905 0.037 62);
+  --muted-foreground: oklch(0.414 0.041 62);
+  --accent: oklch(0.884 0.066 55);
+  --accent-foreground: oklch(0.218 0.017 62);
+  --destructive: oklch(0.47 0.165 12);
+  --destructive-foreground: oklch(0.995 0.003 62);
+  --destructive-ink: oklch(0.414 0.147 12);
+  --success: oklch(0.47 0.109 150);
+  --success-foreground: oklch(0.995 0.003 62);
+  --success-ink: oklch(0.414 0.097 150);
+  --warning: oklch(0.47 0.098 78);
+  --warning-foreground: oklch(0.995 0.003 62);
+  --warning-ink: oklch(0.414 0.087 78);
+  --border: oklch(0.754 0.048 62);
+  --input: oklch(0.6 0.06 62);
+  --ring: oklch(0.45 0.125 42);
+  --chart-1: oklch(0.547 0.145 48);
+  --chart-1-ink: oklch(0.411 0.113 48);
+  --chart-2: oklch(0.547 0.093 195);
+  --chart-2-ink: oklch(0.411 0.07 195);
+  --chart-3: oklch(0.547 0.114 100);
+  --chart-3-ink: oklch(0.411 0.086 100);
+  --chart-4: oklch(0.547 0.145 12);
+  --chart-4-ink: oklch(0.411 0.113 12);
+  --chart-5: oklch(0.547 0.145 285);
+  --chart-5-ink: oklch(0.411 0.113 285);
+  --sidebar: oklch(0.925 0.037 62);
+  --sidebar-foreground: oklch(0.218 0.017 62);
+  --sidebar-primary: oklch(0.45 0.125 42);
+  --sidebar-primary-foreground: oklch(0.995 0.003 62);
+  --sidebar-accent: oklch(0.844 0.069 55);
+  --sidebar-accent-foreground: oklch(0.218 0.017 62);
+  --sidebar-border: oklch(0.733 0.054 62);
+  --sidebar-ring: oklch(0.45 0.125 42);
+  --shadow-color: oklch(0.25 0.017 62);
+  --font-sans: 'Segoe UI', 'Helvetica Neue', system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-serif: Rockwell, 'Roboto Slab', 'Zilla Slab', Georgia, serif;
+  --radius: 0.5rem;
+  --shadow-x: 0px;
+  --shadow-y: 3px;
+  --shadow-blur: 10px;
+  --shadow-spread: -3px;
+  --shadow-opacity: 0.16;
+  --shadow-2xs: 0 1px 1px color-mix(in oklab, var(--shadow-color) 8%, transparent);
+  --shadow-xs: 0 1px 3px color-mix(in oklab, var(--shadow-color) 12%, transparent);
+  --shadow-sm: 0 2px 6px -2px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow: 0 3px 10px -3px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow-md: 0 5px 14px -4px color-mix(in oklab, var(--shadow-color) 24%, transparent);
+  --shadow-lg: 0 8px 18px -5px color-mix(in oklab, var(--shadow-color) 28%, transparent);
+  --shadow-xl: 0 12px 28px -6px color-mix(in oklab, var(--shadow-color) 34%, transparent);
+  --shadow-2xl: 0 18px 45px -8px color-mix(in oklab, var(--shadow-color) 42%, transparent);
+  --tracking-normal: 0.005em;
+  --spacing: 0.25rem;
+}
+
+[data-theme='kiln-almanac'].dark {
+  --background: oklch(0.17 0.022 62);
+  --foreground: oklch(0.952 0.012 62);
+  --card: oklch(0.229 0.011 62);
+  --card-foreground: oklch(0.952 0.012 62);
+  --popover: oklch(0.245 0.011 62);
+  --popover-foreground: oklch(0.952 0.012 62);
+  --primary: oklch(0.79 0.125 42);
+  --primary-foreground: oklch(0.15 0.004 62);
+  --secondary: oklch(0.337 0.037 62);
+  --secondary-foreground: oklch(0.952 0.012 62);
+  --muted: oklch(0.281 0.027 62);
+  --muted-foreground: oklch(0.781 0.03 62);
+  --accent: oklch(0.342 0.048 55);
+  --accent-foreground: oklch(0.952 0.012 62);
+  --destructive: oklch(0.762 0.144 12);
+  --destructive-foreground: oklch(0.15 0.004 62);
+  --destructive-ink: oklch(0.805 0.113 12);
+  --success: oklch(0.762 0.109 150);
+  --success-foreground: oklch(0.15 0.004 62);
+  --success-ink: oklch(0.805 0.097 150);
+  --warning: oklch(0.762 0.125 78);
+  --warning-foreground: oklch(0.15 0.004 62);
+  --warning-ink: oklch(0.805 0.11 78);
+  --border: oklch(0.418 0.035 62);
+  --input: oklch(0.59 0.044 62);
+  --ring: oklch(0.79 0.125 42);
+  --chart-1: oklch(0.775 0.143 48);
+  --chart-1-ink: oklch(0.805 0.113 48);
+  --chart-2: oklch(0.775 0.132 195);
+  --chart-2-ink: oklch(0.805 0.113 195);
+  --chart-3: oklch(0.775 0.145 100);
+  --chart-3-ink: oklch(0.805 0.113 100);
+  --chart-4: oklch(0.775 0.134 12);
+  --chart-4-ink: oklch(0.805 0.113 12);
+  --chart-5: oklch(0.775 0.119 285);
+  --chart-5-ink: oklch(0.805 0.102 285);
+  --sidebar: oklch(0.145 0.027 62);
+  --sidebar-foreground: oklch(0.952 0.012 62);
+  --sidebar-primary: oklch(0.79 0.125 42);
+  --sidebar-primary-foreground: oklch(0.15 0.004 62);
+  --sidebar-accent: oklch(0.32 0.051 55);
+  --sidebar-accent-foreground: oklch(0.952 0.012 62);
+  --sidebar-border: oklch(0.406 0.04 62);
+  --sidebar-ring: oklch(0.79 0.125 42);
+  --shadow-color: oklch(0.078 0.012 62);
+}
+
+/* A wheel-thrown amphora cools inside a ring of firing marks and moon phases. */
+[data-theme='kiln-almanac'] {
+  --pw-linework: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cg fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='240' cy='126' r='98' stroke-width='2'/%3E%3Ccircle cx='240' cy='126' r='109' stroke-width='9' stroke-dasharray='2 11.7' stroke-linecap='butt' opacity='.85'/%3E%3Cg id='half'%3E%3Cpath stroke-width='3.5' d='M240 58H221Q216 58 218 63L224 71Q230 84 222 94C196 108 184 136 196 162C204 180 220 186 222 196L216 204H240'/%3E%3Cpath stroke-width='3' d='M223 75C200 70 194 96 208 106'/%3E%3Cpath stroke-width='2' d='M148 204H26M118 214H56M96 222H74'/%3E%3Ccircle cx='100' cy='126' r='13' stroke-width='2'/%3E%3Ccircle cx='66' cy='126' r='10' stroke-width='2'/%3E%3Ccircle cx='38' cy='126' r='7' stroke-width='2'/%3E%3Cpath stroke-width='2' d='M100 100V92M66 106V100M38 110V106M100 152V160M66 146V152M38 142V146'/%3E%3C/g%3E%3Cuse href='%23half' transform='translate(480 0) scale(-1 1)'/%3E%3C/g%3E%3C/svg%3E");
+  --pw-inlay: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cg fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2.5'%3E%3Cpath d='M200 140L208 124L216 140L224 124L232 140L240 124L248 140L256 124L264 140L272 124L280 140M203 116H277M197 149H283M230 86H250'/%3E%3Cpath stroke-width='2' d='M240 52Q235 47 240 42T240 33M229 52Q225 48 229 44T229 38M251 52Q247 48 251 44T251 38'/%3E%3C/g%3E%3Ccircle cx='214' cy='160' r='2.5'/%3E%3Ccircle cx='227' cy='160' r='2.5'/%3E%3Ccircle cx='240' cy='160' r='2.5'/%3E%3Ccircle cx='253' cy='160' r='2.5'/%3E%3Ccircle cx='266' cy='160' r='2.5'/%3E%3Cg id='half'%3E%3Cpath d='M100 113A13 13 0 0 1 100 139A6 13 0 0 1 100 113ZM66 116A10 10 0 0 1 66 136ZM38 119A7 7 0 0 1 38 133A4 7 0 0 0 38 119Z'/%3E%3C/g%3E%3Cuse href='%23half' transform='translate(480 0) scale(-1 1)'/%3E%3C/svg%3E");
+  --pw-paint: linear-gradient(180deg,var(--chart-1) 18%,var(--primary) 58%,var(--foreground));
+  --pw-glint: var(--chart-2);
+  --pw-faint: color-mix(in oklab, var(--primary) 8%, transparent);
+  --pw-wash: color-mix(in oklab, var(--primary) 18%, transparent);
+  --pw-edge: var(--chart-2);
+  --pw-pattern: radial-gradient(circle at 5px 7px, var(--pw-wash) 0 1.3px, transparent 1.9px), radial-gradient(circle at 21px 17px, var(--pw-faint) 0 2px, transparent 2.6px);
+  --pw-marker: linear-gradient(90deg, var(--pw-edge) 4px, transparent 4px), linear-gradient(90deg, var(--pw-wash), transparent 85%);
+  --pw-reveal: kiln-almanac-reveal;
+}
+
+[data-theme='kiln-almanac'] [data-slot='theme-art'] {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  pointer-events: none;
+}
+
+[data-theme='kiln-almanac'] [data-slot='theme-art']::before,
+[data-theme='kiln-almanac'] [data-slot='theme-art']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  mask: var(--pw-linework) center / contain no-repeat;
+  background: var(--pw-paint);
+}
+
+[data-theme='kiln-almanac'] [data-slot='theme-art']::after {
+  mask-image: var(--pw-inlay);
+  background: var(--pw-glint);
+}
+
+[data-theme='kiln-almanac'] [data-sidebar='sidebar'],
+[data-theme='kiln-almanac'] [data-slot='sidebar-inset'] > header {
+  background-image: var(--pw-pattern);
+  border-color: var(--pw-edge);
+}
+
+[data-theme='kiln-almanac'] [data-slot='page-header'] h1,
+[data-theme='kiln-almanac'] [data-slot='card-title'] {
+  font-family: var(--font-serif);
+  font-weight: 600;
+}
+
+[data-theme='kiln-almanac'] [data-slot='card'] {
+  border-bottom: 3px solid var(--pw-edge);
+  border-radius: 0.5rem 0.5rem 1.4rem 1.4rem;
+  background-image: linear-gradient(135deg, var(--pw-wash) 25%, transparent 25%), linear-gradient(225deg, var(--pw-wash) 25%, transparent 25%);
+  background-size: 14px 7px;
+  background-repeat: repeat-x;
+}
+
+[data-theme='kiln-almanac'] [data-sidebar='menu-button'][data-active='true'],
+[data-theme='kiln-almanac'] [data-sidebar='menu-sub-button'][data-active='true'],
+[data-theme='kiln-almanac'] [data-slot='tabs-trigger'][data-state='active'],
+[data-theme='kiln-almanac'] [data-slot='table-row'][data-state='selected'] > td:first-child {
+  background-image: var(--pw-marker);
+  color: var(--foreground);
+}
+
+[data-theme='kiln-almanac'] [data-slot='table-head'] {
+  background-image: var(--pw-pattern);
+  border-bottom: 1px solid var(--pw-edge);
+}
+
+[data-theme='kiln-almanac'] [data-slot='button'][data-variant='default'] {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+[data-theme='kiln-almanac'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 2px 4px var(--pw-wash));
+  background-color: color-mix(in oklab, var(--primary) 94%, var(--primary-foreground));
+}
+
+[data-theme='kiln-almanac'] [data-slot='button'][data-variant='destructive'] {
+  color: var(--destructive-foreground);
+  background-color: var(--destructive);
+}
+
+[data-theme='kiln-almanac'] :is([data-sidebar='sidebar'], [data-slot='sidebar-inset'] > header, [data-slot='table-head']) {
+  background-size: 29px 23px, 37px 31px;
+}
+
+[data-theme='kiln-almanac'] [data-slot='button'][data-variant='default'] {
+  border-radius: 0.4rem 0.4rem 1rem 1rem;
+  box-shadow: inset 0 -3px 0 var(--chart-2);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme='kiln-almanac'] [data-slot='theme-art']::after {
+    animation: var(--pw-reveal) 1.8s ease-out;
+  }
+}
+
+@keyframes kiln-almanac-reveal {
+  from { opacity: 0; clip-path: inset(100% 0 0 0); }
+  to { clip-path: inset(0); }
+}

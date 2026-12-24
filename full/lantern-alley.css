@@ -1,0 +1,223 @@
+[data-theme='lantern-alley'] {
+  --background: oklch(0.953 0.022 322);
+  --foreground: oklch(0.218 0.012 322);
+  --card: oklch(0.988 0.009 322);
+  --card-foreground: oklch(0.218 0.012 322);
+  --popover: oklch(0.992 0.006 322);
+  --popover-foreground: oklch(0.218 0.012 322);
+  --primary: oklch(0.48 0.17 350);
+  --primary-foreground: oklch(0.995 0.004 322);
+  --secondary: oklch(0.858 0.037 322);
+  --secondary-foreground: oklch(0.218 0.012 322);
+  --muted: oklch(0.905 0.027 322);
+  --muted-foreground: oklch(0.414 0.03 322);
+  --accent: oklch(0.884 0.048 335);
+  --accent-foreground: oklch(0.218 0.012 322);
+  --destructive: oklch(0.47 0.165 28);
+  --destructive-foreground: oklch(0.995 0.004 322);
+  --destructive-ink: oklch(0.414 0.147 28);
+  --success: oklch(0.47 0.106 160);
+  --success-foreground: oklch(0.995 0.004 322);
+  --success-ink: oklch(0.414 0.094 160);
+  --warning: oklch(0.47 0.097 82);
+  --warning-foreground: oklch(0.995 0.004 322);
+  --warning-ink: oklch(0.414 0.086 82);
+  --border: oklch(0.754 0.035 322);
+  --input: oklch(0.6 0.044 322);
+  --ring: oklch(0.48 0.17 350);
+  --chart-1: oklch(0.547 0.145 350);
+  --chart-1-ink: oklch(0.411 0.113 350);
+  --chart-2: oklch(0.547 0.113 82);
+  --chart-2-ink: oklch(0.411 0.085 82);
+  --chart-3: oklch(0.547 0.093 205);
+  --chart-3-ink: oklch(0.411 0.07 205);
+  --chart-4: oklch(0.547 0.145 292);
+  --chart-4-ink: oklch(0.411 0.113 292);
+  --chart-5: oklch(0.547 0.145 150);
+  --chart-5-ink: oklch(0.411 0.113 150);
+  --sidebar: oklch(0.925 0.027 322);
+  --sidebar-foreground: oklch(0.218 0.012 322);
+  --sidebar-primary: oklch(0.48 0.17 350);
+  --sidebar-primary-foreground: oklch(0.995 0.004 322);
+  --sidebar-accent: oklch(0.844 0.051 335);
+  --sidebar-accent-foreground: oklch(0.218 0.012 322);
+  --sidebar-border: oklch(0.733 0.04 322);
+  --sidebar-ring: oklch(0.48 0.17 350);
+  --shadow-color: oklch(0.25 0.012 322);
+  --font-sans: ui-rounded, 'Arial Rounded MT Bold', 'Hiragino Maru Gothic ProN', Quicksand, system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-serif: Georgia, serif;
+  --radius: 1rem;
+  --shadow-x: 0px;
+  --shadow-y: 3px;
+  --shadow-blur: 10px;
+  --shadow-spread: -3px;
+  --shadow-opacity: 0.16;
+  --shadow-2xs: 0 1px 1px color-mix(in oklab, var(--shadow-color) 8%, transparent);
+  --shadow-xs: 0 1px 3px color-mix(in oklab, var(--shadow-color) 12%, transparent);
+  --shadow-sm: 0 2px 6px -2px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow: 0 3px 10px -3px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow-md: 0 5px 14px -4px color-mix(in oklab, var(--shadow-color) 24%, transparent);
+  --shadow-lg: 0 8px 18px -5px color-mix(in oklab, var(--shadow-color) 28%, transparent);
+  --shadow-xl: 0 12px 28px -6px color-mix(in oklab, var(--shadow-color) 34%, transparent);
+  --shadow-2xl: 0 18px 45px -8px color-mix(in oklab, var(--shadow-color) 42%, transparent);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+[data-theme='lantern-alley'].dark {
+  --background: oklch(0.165 0.04 322);
+  --foreground: oklch(0.952 0.022 322);
+  --card: oklch(0.229 0.02 322);
+  --card-foreground: oklch(0.952 0.022 322);
+  --popover: oklch(0.245 0.02 322);
+  --popover-foreground: oklch(0.952 0.022 322);
+  --primary: oklch(0.78 0.14 350);
+  --primary-foreground: oklch(0.15 0.004 322);
+  --secondary: oklch(0.337 0.068 322);
+  --secondary-foreground: oklch(0.952 0.022 322);
+  --muted: oklch(0.281 0.05 322);
+  --muted-foreground: oklch(0.781 0.054 322);
+  --accent: oklch(0.342 0.088 335);
+  --accent-foreground: oklch(0.952 0.022 322);
+  --destructive: oklch(0.762 0.141 28);
+  --destructive-foreground: oklch(0.15 0.004 322);
+  --destructive-ink: oklch(0.805 0.111 28);
+  --success: oklch(0.762 0.109 160);
+  --success-foreground: oklch(0.15 0.004 322);
+  --success-ink: oklch(0.805 0.097 160);
+  --warning: oklch(0.762 0.125 82);
+  --warning-foreground: oklch(0.15 0.004 322);
+  --warning-ink: oklch(0.805 0.11 82);
+  --border: oklch(0.418 0.064 322);
+  --input: oklch(0.59 0.08 322);
+  --ring: oklch(0.78 0.14 350);
+  --chart-1: oklch(0.775 0.145 350);
+  --chart-1-ink: oklch(0.805 0.113 350);
+  --chart-2: oklch(0.775 0.145 82);
+  --chart-2-ink: oklch(0.805 0.113 82);
+  --chart-3: oklch(0.775 0.132 205);
+  --chart-3-ink: oklch(0.805 0.113 205);
+  --chart-4: oklch(0.775 0.125 292);
+  --chart-4-ink: oklch(0.805 0.107 292);
+  --chart-5: oklch(0.775 0.145 150);
+  --chart-5-ink: oklch(0.805 0.113 150);
+  --sidebar: oklch(0.135 0.05 322);
+  --sidebar-foreground: oklch(0.952 0.022 322);
+  --sidebar-primary: oklch(0.78 0.14 350);
+  --sidebar-primary-foreground: oklch(0.15 0.004 322);
+  --sidebar-accent: oklch(0.32 0.092 335);
+  --sidebar-accent-foreground: oklch(0.952 0.022 322);
+  --sidebar-border: oklch(0.406 0.072 322);
+  --sidebar-ring: oklch(0.78 0.14 350);
+  --shadow-color: oklch(0.078 0.022 322);
+}
+
+/* Paper lanterns flicker on along a wire above the night-market roofs. */
+[data-theme='lantern-alley'] {
+  --pw-linework: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cg fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'%3E%3Cpath d='M0 30Q240 94 480 30'/%3E%3Cpath d='M240 62V72M228 72H252V78H228ZM228 170H252V176H228Z'/%3E%3Cellipse cx='240' cy='124' rx='50' ry='46' stroke-width='3'/%3E%3Cellipse cx='240' cy='124' rx='32' ry='46' stroke-width='1.5'/%3E%3Cellipse cx='240' cy='124' rx='13' ry='46' stroke-width='1.5'/%3E%3Cg id='half'%3E%3Cpath d='M150 57V66M141 66H159V71H141ZM141 145H159V150H141ZM60 44V52M53 52H67V56H53ZM53 100H67V104H53Z'/%3E%3Cellipse cx='150' cy='108' rx='24' ry='37' stroke-width='3'/%3E%3Cpath stroke-width='1.5' d='M129 90H171M126 108H174M129 126H171'/%3E%3Ccircle cx='60' cy='78' r='22' stroke-width='3'/%3E%3Cellipse cx='60' cy='78' rx='10' ry='22' stroke-width='1.5'/%3E%3Cpath d='M8 232V214L22 202H94L108 214V232M2 214H114M118 232V221H180V232M112 221H186'/%3E%3C/g%3E%3Cuse href='%23half' transform='translate(480 0) scale(-1 1)'/%3E%3C/g%3E%3C/svg%3E");
+  --pw-inlay: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cg opacity='.38'%3E%3Cellipse cx='240' cy='124' rx='50' ry='46'/%3E%3Cellipse cx='150' cy='108' rx='24' ry='37'/%3E%3Cellipse cx='330' cy='108' rx='24' ry='37'/%3E%3Ccircle cx='60' cy='78' r='22'/%3E%3Ccircle cx='420' cy='78' r='22'/%3E%3C/g%3E%3Ccircle cx='240' cy='124' r='11' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='240' cy='124' r='4'/%3E%3Cg id='half'%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' d='M150 150V170M60 104V120M145 164V174M155 164V174'/%3E%3Ccircle cx='150' cy='158' r='3.5'/%3E%3Ccircle cx='60' cy='110' r='3'/%3E%3Cpath d='M28 212h8v9h-8zM46 212h8v9h-8zM78 212h8v9h-8zM130 224h7v6h-7zM158 224h7v6h-7z'/%3E%3Ccircle cx='104' cy='22' r='1.8'/%3E%3Ccircle cx='196' cy='34' r='1.5'/%3E%3Ccircle cx='24' cy='150' r='1.5'/%3E%3Ccircle cx='108' cy='170' r='1.8'/%3E%3Ccircle cx='196' cy='196' r='1.5'/%3E%3C/g%3E%3Cuse href='%23half' transform='translate(480 0) scale(-1 1)'/%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' d='M240 176V200M234 192V206M240 194V210M246 192V206'/%3E%3Ccircle cx='240' cy='184' r='4.5'/%3E%3C/svg%3E");
+  --pw-paint: linear-gradient(180deg,var(--chart-4),var(--primary) 48%,var(--chart-4));
+  --pw-glint: var(--chart-2);
+  --pw-faint: color-mix(in oklab, var(--primary) 8%, transparent);
+  --pw-wash: color-mix(in oklab, var(--primary) 18%, transparent);
+  --pw-edge: var(--chart-2);
+  --pw-pattern: repeating-linear-gradient(45deg, transparent 0 13px, var(--pw-faint) 13px 14px), repeating-linear-gradient(-45deg, transparent 0 13px, var(--pw-faint) 13px 14px);
+  --pw-marker: linear-gradient(90deg, var(--pw-edge) 3px, transparent 3px), radial-gradient(ellipse at left, var(--pw-wash), transparent 78%);
+  --pw-reveal: lantern-alley-reveal;
+}
+
+[data-theme='lantern-alley'] [data-slot='theme-art'] {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  pointer-events: none;
+}
+
+[data-theme='lantern-alley'] [data-slot='theme-art']::before,
+[data-theme='lantern-alley'] [data-slot='theme-art']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  mask: var(--pw-linework) center / contain no-repeat;
+  background: var(--pw-paint);
+}
+
+[data-theme='lantern-alley'] [data-slot='theme-art']::after {
+  mask-image: var(--pw-inlay);
+  background: var(--pw-glint);
+}
+
+[data-theme='lantern-alley'] [data-sidebar='sidebar'],
+[data-theme='lantern-alley'] [data-slot='sidebar-inset'] > header {
+  background-image: var(--pw-pattern);
+  border-color: var(--pw-edge);
+}
+
+[data-theme='lantern-alley'] [data-slot='page-header'] h1,
+[data-theme='lantern-alley'] [data-slot='card-title'] {
+  font-weight: 800;
+}
+
+[data-theme='lantern-alley'] [data-slot='card'] {
+  border-color: color-mix(in oklab, var(--primary) 40%, var(--border));
+  border-radius: 1.25rem;
+  background-image: radial-gradient(circle at 50% 0, var(--pw-edge) 0 4px, transparent 5px), radial-gradient(ellipse 55% 3.5rem at 50% 0, var(--pw-wash), transparent);
+  background-repeat: no-repeat;
+}
+
+[data-theme='lantern-alley'] [data-sidebar='menu-button'][data-active='true'],
+[data-theme='lantern-alley'] [data-sidebar='menu-sub-button'][data-active='true'],
+[data-theme='lantern-alley'] [data-slot='tabs-trigger'][data-state='active'],
+[data-theme='lantern-alley'] [data-slot='table-row'][data-state='selected'] > td:first-child {
+  background-image: var(--pw-marker);
+  color: var(--foreground);
+}
+
+[data-theme='lantern-alley'] [data-slot='table-head'] {
+  background-image: var(--pw-pattern);
+  border-bottom: 1px solid var(--pw-edge);
+}
+
+[data-theme='lantern-alley'] [data-slot='button'][data-variant='default'] {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+[data-theme='lantern-alley'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 2px 4px var(--pw-wash));
+  background-color: color-mix(in oklab, var(--primary) 94%, var(--primary-foreground));
+}
+
+[data-theme='lantern-alley'] [data-slot='button'][data-variant='destructive'] {
+  color: var(--destructive-foreground);
+  background-color: var(--destructive);
+}
+
+[data-theme='lantern-alley'].dark [data-slot='card'] {
+  box-shadow: 0 14px 30px -20px var(--primary);
+}
+
+[data-theme='lantern-alley'] [data-slot='button'][data-variant='default'] {
+  border-radius: 999px;
+  background-image: linear-gradient(180deg, color-mix(in oklab, var(--primary-foreground) 16%, transparent), transparent 60%);
+}
+
+[data-theme='lantern-alley'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 0 7px var(--primary));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme='lantern-alley'] [data-slot='theme-art']::after {
+    animation: var(--pw-reveal) 1.8s ease-out;
+  }
+}
+
+@keyframes lantern-alley-reveal {
+  0% { opacity: 0; }
+  22% { opacity: 1; }
+  34% { opacity: 0.25; }
+  48% { opacity: 1; }
+  58% { opacity: 0.6; }
+  70% { opacity: 1; }
+}

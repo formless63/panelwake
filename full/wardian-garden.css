@@ -1,0 +1,216 @@
+[data-theme='wardian-garden'] {
+  --background: oklch(0.948 0.022 140);
+  --foreground: oklch(0.218 0.012 140);
+  --card: oklch(0.988 0.011 140);
+  --card-foreground: oklch(0.218 0.012 140);
+  --popover: oklch(0.992 0.011 140);
+  --popover-foreground: oklch(0.218 0.012 140);
+  --primary: oklch(0.43 0.105 152);
+  --primary-foreground: oklch(0.995 0.004 140);
+  --secondary: oklch(0.858 0.037 140);
+  --secondary-foreground: oklch(0.218 0.012 140);
+  --muted: oklch(0.905 0.027 140);
+  --muted-foreground: oklch(0.414 0.03 140);
+  --accent: oklch(0.884 0.048 128);
+  --accent-foreground: oklch(0.218 0.012 140);
+  --destructive: oklch(0.47 0.165 25);
+  --destructive-foreground: oklch(0.995 0.004 140);
+  --destructive-ink: oklch(0.414 0.147 25);
+  --success: oklch(0.47 0.099 165);
+  --success-foreground: oklch(0.995 0.004 140);
+  --success-ink: oklch(0.414 0.087 165);
+  --warning: oklch(0.47 0.101 72);
+  --warning-foreground: oklch(0.995 0.004 140);
+  --warning-ink: oklch(0.414 0.089 72);
+  --border: oklch(0.754 0.035 140);
+  --input: oklch(0.6 0.044 140);
+  --ring: oklch(0.43 0.105 152);
+  --chart-1: oklch(0.547 0.145 145);
+  --chart-1-ink: oklch(0.411 0.113 145);
+  --chart-2: oklch(0.547 0.145 2);
+  --chart-2-ink: oklch(0.411 0.113 2);
+  --chart-3: oklch(0.547 0.112 92);
+  --chart-3-ink: oklch(0.411 0.084 92);
+  --chart-4: oklch(0.547 0.101 222);
+  --chart-4-ink: oklch(0.411 0.076 222);
+  --chart-5: oklch(0.547 0.145 312);
+  --chart-5-ink: oklch(0.411 0.113 312);
+  --sidebar: oklch(0.975 0.027 140);
+  --sidebar-foreground: oklch(0.218 0.012 140);
+  --sidebar-primary: oklch(0.43 0.105 152);
+  --sidebar-primary-foreground: oklch(0.995 0.004 140);
+  --sidebar-accent: oklch(0.844 0.051 128);
+  --sidebar-accent-foreground: oklch(0.218 0.012 140);
+  --sidebar-border: oklch(0.733 0.04 140);
+  --sidebar-ring: oklch(0.43 0.105 152);
+  --shadow-color: oklch(0.25 0.012 140);
+  --font-sans: 'Avenir Next', Avenir, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-serif: Baskerville, 'Baskerville Old Face', 'Hoefler Text', Georgia, serif;
+  --radius: 0.375rem;
+  --shadow-x: 0px;
+  --shadow-y: 3px;
+  --shadow-blur: 10px;
+  --shadow-spread: -3px;
+  --shadow-opacity: 0.16;
+  --shadow-2xs: 0 1px 1px color-mix(in oklab, var(--shadow-color) 8%, transparent);
+  --shadow-xs: 0 1px 3px color-mix(in oklab, var(--shadow-color) 12%, transparent);
+  --shadow-sm: 0 2px 6px -2px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow: 0 3px 10px -3px color-mix(in oklab, var(--shadow-color) 16%, transparent);
+  --shadow-md: 0 5px 14px -4px color-mix(in oklab, var(--shadow-color) 24%, transparent);
+  --shadow-lg: 0 8px 18px -5px color-mix(in oklab, var(--shadow-color) 28%, transparent);
+  --shadow-xl: 0 12px 28px -6px color-mix(in oklab, var(--shadow-color) 34%, transparent);
+  --shadow-2xl: 0 18px 45px -8px color-mix(in oklab, var(--shadow-color) 42%, transparent);
+  --tracking-normal: 0.01em;
+  --spacing: 0.25rem;
+}
+
+[data-theme='wardian-garden'].dark {
+  --background: oklch(0.17 0.022 140);
+  --foreground: oklch(0.952 0.012 140);
+  --card: oklch(0.229 0.011 140);
+  --card-foreground: oklch(0.952 0.012 140);
+  --popover: oklch(0.245 0.011 140);
+  --popover-foreground: oklch(0.952 0.012 140);
+  --primary: oklch(0.83 0.13 152);
+  --primary-foreground: oklch(0.15 0.004 140);
+  --secondary: oklch(0.337 0.037 140);
+  --secondary-foreground: oklch(0.952 0.012 140);
+  --muted: oklch(0.281 0.027 140);
+  --muted-foreground: oklch(0.781 0.03 140);
+  --accent: oklch(0.342 0.048 128);
+  --accent-foreground: oklch(0.952 0.012 140);
+  --destructive: oklch(0.762 0.141 25);
+  --destructive-foreground: oklch(0.15 0.004 140);
+  --destructive-ink: oklch(0.805 0.111 25);
+  --success: oklch(0.762 0.109 165);
+  --success-foreground: oklch(0.15 0.004 140);
+  --success-ink: oklch(0.805 0.097 165);
+  --warning: oklch(0.762 0.125 72);
+  --warning-foreground: oklch(0.15 0.004 140);
+  --warning-ink: oklch(0.805 0.11 72);
+  --border: oklch(0.418 0.035 140);
+  --input: oklch(0.59 0.044 140);
+  --ring: oklch(0.83 0.13 152);
+  --chart-1: oklch(0.775 0.145 145);
+  --chart-1-ink: oklch(0.805 0.113 145);
+  --chart-2: oklch(0.775 0.142 2);
+  --chart-2-ink: oklch(0.805 0.113 2);
+  --chart-3: oklch(0.775 0.145 92);
+  --chart-3-ink: oklch(0.805 0.113 92);
+  --chart-4: oklch(0.775 0.143 222);
+  --chart-4-ink: oklch(0.805 0.113 222);
+  --chart-5: oklch(0.775 0.145 312);
+  --chart-5-ink: oklch(0.805 0.113 312);
+  --sidebar: oklch(0.2 0.027 140);
+  --sidebar-foreground: oklch(0.952 0.012 140);
+  --sidebar-primary: oklch(0.83 0.13 152);
+  --sidebar-primary-foreground: oklch(0.15 0.004 140);
+  --sidebar-accent: oklch(0.32 0.051 128);
+  --sidebar-accent-foreground: oklch(0.952 0.012 140);
+  --sidebar-border: oklch(0.406 0.04 140);
+  --sidebar-ring: oklch(0.83 0.13 152);
+  --shadow-color: oklch(0.078 0.012 140);
+}
+
+/* Fern fronds outgrow a gabled glass case on a potting bench. */
+[data-theme='wardian-garden'] {
+  --pw-linework: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cg fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='3' d='M148 196H332V210H148ZM150 100H330M156 196V100Q156 42 240 28Q324 42 324 100V196M26 216H454'/%3E%3Cpath stroke-width='1.5' d='M198 100V196M240 28V196M282 100V196M198 100Q200 52 240 28M282 100Q280 52 240 28M158 216V210H172V216M308 216V210H322V216'/%3E%3Cpath stroke-width='1' opacity='.7' d='M156 150H324M165 66H315'/%3E%3Ccircle cx='240' cy='17' r='5' stroke-width='2'/%3E%3Cpath stroke-width='2' d='M240 22V28'/%3E%3Cg id='half'%3E%3Cpath stroke-width='2.5' d='M70 186H110M73 186L77 216M107 186L103 216'/%3E%3Cpath stroke-width='1.5' d='M75 196H105'/%3E%3C/g%3E%3Cuse href='%23half' transform='translate(480 0) scale(-1 1)'/%3E%3C/g%3E%3C/svg%3E");
+  --pw-inlay: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cpath d='M242 166Q254 168 260 157Q247 156 242 166M242 166Q229 168 224 157Q236 156 242 166M242 154Q258 156 264 141Q248 141 242 154M242 154Q226 158 218 144Q234 142 242 154M241 143Q256 144 261 129Q246 130 241 143M241 143Q226 147 218 134Q233 131 241 143M239 132Q254 132 258 118Q244 119 239 132M239 132Q225 136 217 125Q231 121 239 132M237 121Q251 120 254 107Q241 109 237 121M237 121Q224 126 216 116Q229 112 237 121M234 110Q247 109 249 97Q237 99 234 110M234 110Q223 116 215 107Q227 102 234 110M231 100Q243 98 244 87Q233 90 231 100M231 100Q221 106 213 98Q223 93 231 100M227 90Q238 88 238 77Q228 81 227 90M227 90Q218 96 211 89Q220 84 227 90M223 80Q232 78 232 68Q223 72 223 80M223 80Q215 86 208 80Q216 75 223 80M218 71Q225 68 225 60Q218 64 218 71M218 71Q212 76 205 71Q212 67 218 71M212 61Q218 59 217 53Q212 56 212 61M212 61Q208 66 202 63Q207 59 212 61M206 52Q209 51 208 47Q205 49 206 52M206 52Q203 55 200 53Q203 51 206 52M250 171Q259 178 268 171Q258 165 250 171M250 171Q239 167 239 156Q250 161 250 171M255 161Q266 171 278 163Q266 155 255 161M255 161Q242 156 243 142Q256 148 255 161M261 152Q271 162 283 155Q272 146 261 152M261 152Q249 146 251 132Q263 139 261 152M268 142Q277 152 289 147Q279 138 268 142M268 142Q257 136 260 124Q270 131 268 142M276 133Q284 143 295 138Q286 129 276 133M276 133Q266 127 269 115Q279 123 276 133M285 124Q291 133 302 130Q294 121 285 124M285 124Q275 117 279 107Q288 114 285 124M294 115Q300 124 310 121Q303 113 294 115M294 115Q286 109 290 99Q297 106 294 115M304 106Q309 115 318 112Q312 105 304 106M304 106Q297 100 301 92Q307 98 304 106M315 98Q319 105 327 103Q322 96 315 98M315 98Q309 92 312 84Q318 91 315 98M327 89Q330 96 337 94Q333 88 327 89M327 89Q322 84 325 78Q329 83 327 89M339 81Q341 86 347 85Q344 80 339 81M339 81Q335 76 338 72Q341 76 339 81M352 72Q354 76 357 75Q355 72 352 72M352 72Q350 70 352 67Q354 70 352 72M230 174Q240 171 239 161Q230 165 230 174M230 174Q223 181 214 176Q223 170 230 174M224 165Q233 160 231 150Q223 156 224 165M224 165Q217 172 208 167Q216 161 224 165M216 156Q224 151 222 142Q215 148 216 156M216 156Q211 163 202 160Q209 153 216 156M208 147Q215 142 212 135Q206 140 208 147M208 147Q204 154 196 152Q201 146 208 147M199 140Q204 135 201 129Q196 134 199 140M199 140Q196 146 189 145Q193 139 199 140M189 133Q192 129 190 124Q186 129 189 133M189 133Q187 138 181 138Q184 133 189 133M178 127Q180 124 178 122Q176 125 178 127M178 127Q177 130 174 130Q175 127 178 127M251 183Q255 190 263 188Q258 181 251 183M251 183Q244 177 247 170Q253 176 251 183M259 176Q262 183 270 182Q266 176 259 176M259 176Q254 171 258 164Q263 170 259 176M270 170Q271 176 278 176Q275 170 270 170M270 170Q266 165 270 160Q273 166 270 170M281 165Q282 170 287 170Q286 166 281 165M281 165Q279 161 282 157Q284 162 281 165M294 160Q295 163 298 164Q297 161 294 160M294 160Q293 158 295 156Q296 159 294 160M90 170Q75 165 71 150Q88 153 90 170ZM90 163Q105 157 109 142Q92 146 90 163ZM390 160Q378 150 380 134Q392 142 390 160ZM391 150Q403 140 402 124Q390 132 391 150Z'/%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' d='M240 194Q250 110 204 50M240 194Q262 126 356 70M240 194Q222 148 176 126M240 194Q256 172 296 160M90 186V158M390 186V140'/%3E%3Ccircle cx='128' cy='58' r='2.5'/%3E%3Ccircle cx='110' cy='84' r='1.5'/%3E%3Ccircle cx='142' cy='34' r='1.5'/%3E%3Ccircle cx='372' cy='40' r='2.5'/%3E%3Ccircle cx='396' cy='60' r='1.5'/%3E%3Ccircle cx='350' cy='24' r='1.5'/%3E%3C/svg%3E");
+  --pw-paint: linear-gradient(180deg,var(--muted-foreground),var(--foreground));
+  --pw-glint: linear-gradient(0deg,var(--primary) 42%,var(--chart-1) 66%,var(--chart-2) 84%);
+  --pw-faint: color-mix(in oklab, var(--primary) 8%, transparent);
+  --pw-wash: color-mix(in oklab, var(--primary) 18%, transparent);
+  --pw-edge: var(--primary);
+  --pw-pattern: repeating-linear-gradient(115deg, transparent 0 1.7rem, var(--pw-faint) 1.7rem 1.9rem, transparent 1.9rem 2.2rem, var(--pw-faint) 2.2rem 2.26rem);
+  --pw-marker: radial-gradient(ellipse 0.45rem 55% at 0 50%, var(--primary) 96%, transparent), linear-gradient(90deg, var(--pw-wash), transparent);
+  --pw-reveal: wardian-garden-reveal;
+}
+
+[data-theme='wardian-garden'] [data-slot='theme-art'] {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  pointer-events: none;
+}
+
+[data-theme='wardian-garden'] [data-slot='theme-art']::before,
+[data-theme='wardian-garden'] [data-slot='theme-art']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  mask: var(--pw-linework) center / contain no-repeat;
+  background: var(--pw-paint);
+}
+
+[data-theme='wardian-garden'] [data-slot='theme-art']::after {
+  mask-image: var(--pw-inlay);
+  background: var(--pw-glint);
+}
+
+[data-theme='wardian-garden'] [data-sidebar='sidebar'],
+[data-theme='wardian-garden'] [data-slot='sidebar-inset'] > header {
+  background-image: var(--pw-pattern);
+  border-color: var(--pw-edge);
+}
+
+[data-theme='wardian-garden'] [data-slot='page-header'] h1,
+[data-theme='wardian-garden'] [data-slot='card-title'] {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+[data-theme='wardian-garden'] [data-slot='card'] {
+  border-color: color-mix(in oklab, var(--primary) 45%, var(--border));
+  border-radius: 1.6rem 1.6rem 0.25rem 0.25rem;
+  background-image: radial-gradient(ellipse 70% 5rem at 50% 0, var(--pw-wash), transparent), linear-gradient(90deg, transparent calc(50% - 0.5px), var(--pw-wash) calc(50% - 0.5px) calc(50% + 0.5px), transparent calc(50% + 0.5px));
+  background-size: auto, 100% 0.9rem;
+  background-repeat: no-repeat;
+}
+
+[data-theme='wardian-garden'] [data-sidebar='menu-button'][data-active='true'],
+[data-theme='wardian-garden'] [data-sidebar='menu-sub-button'][data-active='true'],
+[data-theme='wardian-garden'] [data-slot='tabs-trigger'][data-state='active'],
+[data-theme='wardian-garden'] [data-slot='table-row'][data-state='selected'] > td:first-child {
+  background-image: var(--pw-marker);
+  color: var(--foreground);
+}
+
+[data-theme='wardian-garden'] [data-slot='table-head'] {
+  background-image: var(--pw-pattern);
+  border-bottom: 1px solid var(--pw-edge);
+}
+
+[data-theme='wardian-garden'] [data-slot='button'][data-variant='default'] {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+[data-theme='wardian-garden'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 2px 4px var(--pw-wash));
+  background-color: color-mix(in oklab, var(--primary) 94%, var(--primary-foreground));
+}
+
+[data-theme='wardian-garden'] [data-slot='button'][data-variant='destructive'] {
+  color: var(--destructive-foreground);
+  background-color: var(--destructive);
+}
+
+[data-theme='wardian-garden'] [data-slot='button'][data-variant='default'] {
+  border-radius: 0.2rem;
+  box-shadow: inset 0 0 0 2px var(--primary), inset 0 0 0 3px var(--primary-foreground);
+  letter-spacing: 0.04em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme='wardian-garden'] [data-slot='theme-art']::after {
+    animation: var(--pw-reveal) 1.8s ease-out;
+  }
+}
+
+@keyframes wardian-garden-reveal {
+  from { opacity: 0; transform: scale(0.8) rotate(-3deg); transform-origin: 50% 82%; }
+  to { transform-origin: 50% 82%; }
+}

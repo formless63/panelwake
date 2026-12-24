@@ -1,0 +1,240 @@
+[data-theme='misprint-club'] {
+  --background: oklch(0.953 0.03 95);
+  --foreground: oklch(0.218 0.017 95);
+  --card: oklch(0.988 0.015 95);
+  --card-foreground: oklch(0.218 0.017 95);
+  --popover: oklch(0.992 0.013 95);
+  --popover-foreground: oklch(0.218 0.017 95);
+  --primary: oklch(0.42 0.2 266);
+  --primary-foreground: oklch(0.995 0.004 95);
+  --secondary: oklch(0.858 0.051 95);
+  --secondary-foreground: oklch(0.218 0.017 95);
+  --muted: oklch(0.905 0.037 95);
+  --muted-foreground: oklch(0.414 0.041 95);
+  --accent: oklch(0.884 0.063 8);
+  --accent-foreground: oklch(0.218 0.017 95);
+  --destructive: oklch(0.47 0.165 32);
+  --destructive-foreground: oklch(0.995 0.004 95);
+  --destructive-ink: oklch(0.414 0.147 32);
+  --success: oklch(0.47 0.109 150);
+  --success-foreground: oklch(0.995 0.004 95);
+  --success-ink: oklch(0.414 0.097 150);
+  --warning: oklch(0.47 0.102 70);
+  --warning-foreground: oklch(0.995 0.004 95);
+  --warning-ink: oklch(0.414 0.09 70);
+  --border: oklch(0.754 0.048 95);
+  --input: oklch(0.6 0.06 95);
+  --ring: oklch(0.42 0.2 266);
+  --chart-1: oklch(0.547 0.17 266);
+  --chart-1-ink: oklch(0.411 0.133 266);
+  --chart-2: oklch(0.547 0.17 5);
+  --chart-2-ink: oklch(0.411 0.133 5);
+  --chart-3: oklch(0.547 0.151 150);
+  --chart-3-ink: oklch(0.411 0.114 150);
+  --chart-4: oklch(0.547 0.112 92);
+  --chart-4-ink: oklch(0.411 0.085 92);
+  --chart-5: oklch(0.547 0.093 205);
+  --chart-5-ink: oklch(0.411 0.071 205);
+  --sidebar: oklch(0.953 0.037 95);
+  --sidebar-foreground: oklch(0.218 0.017 95);
+  --sidebar-primary: oklch(0.42 0.2 266);
+  --sidebar-primary-foreground: oklch(0.995 0.004 95);
+  --sidebar-accent: oklch(0.844 0.069 8);
+  --sidebar-accent-foreground: oklch(0.218 0.017 95);
+  --sidebar-border: oklch(0.733 0.054 95);
+  --sidebar-ring: oklch(0.42 0.2 266);
+  --shadow-color: oklch(0.25 0.017 95);
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono: 'Courier New', ui-monospace, monospace;
+  --font-serif: Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Narrow', sans-serif;
+  --radius: 0rem;
+  --shadow-x: 3px;
+  --shadow-y: 3px;
+  --shadow-blur: 0px;
+  --shadow-spread: 0px;
+  --shadow-opacity: 1;
+  --shadow-2xs: 1px 1px 0 0 var(--shadow-color);
+  --shadow-xs: 2px 2px 0 0 var(--shadow-color);
+  --shadow-sm: 2px 2px 0 0 var(--shadow-color);
+  --shadow: 3px 3px 0 0 var(--shadow-color);
+  --shadow-md: 4px 4px 0 0 var(--shadow-color);
+  --shadow-lg: 6px 6px 0 0 var(--shadow-color);
+  --shadow-xl: 8px 8px 0 0 var(--shadow-color);
+  --shadow-2xl: 12px 12px 0 0 var(--shadow-color);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+[data-theme='misprint-club'].dark {
+  --background: oklch(0.17 0.012 95);
+  --foreground: oklch(0.952 0.007 95);
+  --card: oklch(0.229 0.006 95);
+  --card-foreground: oklch(0.952 0.007 95);
+  --popover: oklch(0.245 0.006 95);
+  --popover-foreground: oklch(0.952 0.007 95);
+  --primary: oklch(0.78 0.111 266);
+  --primary-foreground: oklch(0.15 0.004 95);
+  --secondary: oklch(0.337 0.02 95);
+  --secondary-foreground: oklch(0.952 0.007 95);
+  --muted: oklch(0.281 0.015 95);
+  --muted-foreground: oklch(0.781 0.016 95);
+  --accent: oklch(0.342 0.026 8);
+  --accent-foreground: oklch(0.952 0.007 95);
+  --destructive: oklch(0.762 0.142 32);
+  --destructive-foreground: oklch(0.15 0.004 95);
+  --destructive-ink: oklch(0.805 0.112 32);
+  --success: oklch(0.762 0.109 150);
+  --success-foreground: oklch(0.15 0.004 95);
+  --success-ink: oklch(0.805 0.097 150);
+  --warning: oklch(0.762 0.125 70);
+  --warning-foreground: oklch(0.15 0.004 95);
+  --warning-ink: oklch(0.805 0.11 70);
+  --border: oklch(0.418 0.019 95);
+  --input: oklch(0.59 0.024 95);
+  --ring: oklch(0.78 0.111 266);
+  --chart-1: oklch(0.775 0.113 266);
+  --chart-1-ink: oklch(0.805 0.097 266);
+  --chart-2: oklch(0.775 0.139 5);
+  --chart-2-ink: oklch(0.805 0.117 5);
+  --chart-3: oklch(0.775 0.17 150);
+  --chart-3-ink: oklch(0.805 0.133 150);
+  --chart-4: oklch(0.775 0.158 92);
+  --chart-4-ink: oklch(0.805 0.133 92);
+  --chart-5: oklch(0.775 0.132 205);
+  --chart-5-ink: oklch(0.805 0.133 205);
+  --sidebar: oklch(0.17 0.015 95);
+  --sidebar-foreground: oklch(0.952 0.007 95);
+  --sidebar-primary: oklch(0.78 0.111 266);
+  --sidebar-primary-foreground: oklch(0.15 0.004 95);
+  --sidebar-accent: oklch(0.32 0.028 8);
+  --sidebar-accent-foreground: oklch(0.952 0.007 95);
+  --sidebar-border: oklch(0.406 0.022 95);
+  --sidebar-ring: oklch(0.78 0.111 266);
+  --shadow-color: oklch(0.078 0.007 95);
+}
+
+/* A two-color print proof with a halftone sun knocked out of register. */
+[data-theme='misprint-club'] {
+  --pw-linework: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Ccircle cx='170' cy='112' r='66' opacity='.92'/%3E%3Cg fill='none' stroke='black'%3E%3Cpath stroke-width='4' stroke-linejoin='round' d='M340 54L414 170H266Z'/%3E%3Cpath stroke-width='9' stroke-linecap='round' d='M276 204q13-20 26 0t26 0t26 0t26 0t26 0t26 0'/%3E%3Cpath stroke-width='1.5' d='M30 8V24M8 30H24M450 8V24M456 30H472M30 216V232M8 210H24M450 216V232M456 210H472M446 96V144M422 120H470'/%3E%3Ccircle cx='446' cy='120' r='12' stroke-width='1.5'/%3E%3C/g%3E%3Cpath d='M52 204h12v12h-12z'/%3E%3Cpath opacity='.75' d='M68 204h12v12h-12z'/%3E%3Cpath opacity='.5' d='M84 204h12v12h-12z'/%3E%3Cpath opacity='.28' d='M100 204h12v12h-12z'/%3E%3C/svg%3E");
+  --pw-inlay: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 240'%3E%3Cg transform='rotate(-35 214 124)' fill='none' stroke='black' stroke-linecap='round' stroke-dasharray='0 9'%3E%3Cpath stroke-width='1.2' d='M198 62H236'/%3E%3Cpath stroke-width='1.7' d='M175.5 71H253'/%3E%3Cpath stroke-width='2.2' d='M171 80H263'/%3E%3Cpath stroke-width='2.7' d='M166.5 89H269'/%3E%3Cpath stroke-width='3.2' d='M162 98H274'/%3E%3Cpath stroke-width='3.7' d='M157.5 107H277'/%3E%3Cpath stroke-width='4.2' d='M153 116H279'/%3E%3Cpath stroke-width='4.8' d='M148.5 125H279'/%3E%3Cpath stroke-width='5.3' d='M153 134H279'/%3E%3Cpath stroke-width='5.8' d='M157.5 143H277'/%3E%3Cpath stroke-width='6.3' d='M162 152H273'/%3E%3Cpath stroke-width='6.8' d='M166.5 161H268'/%3E%3Cpath stroke-width='7.3' d='M171 170H261'/%3E%3Cpath stroke-width='7.8' d='M184.5 179H250'/%3E%3C/g%3E%3Cpath opacity='.9' d='M350 44L424 160H276Z'/%3E%3Cg fill='none' stroke='black'%3E%3Cpath stroke-width='1.5' d='M450 99V147M426 123H474'/%3E%3Ccircle cx='450' cy='123' r='12' stroke-width='1.5'/%3E%3Cpath stroke-width='5' stroke-linecap='round' d='M84 28V60M68 44H100M73 33L95 55M95 33L73 55'/%3E%3C/g%3E%3Cpath d='M124 204h12v12h-12z'/%3E%3Cpath opacity='.7' d='M140 204h12v12h-12z'/%3E%3Cpath opacity='.4' d='M156 204h12v12h-12z'/%3E%3C/svg%3E");
+  --pw-paint: var(--primary);
+  --pw-glint: var(--chart-2);
+  --pw-faint: color-mix(in oklab, var(--primary) 8%, transparent);
+  --pw-wash: color-mix(in oklab, var(--primary) 18%, transparent);
+  --pw-edge: var(--chart-2);
+  --pw-pattern: radial-gradient(circle, color-mix(in oklab, var(--primary) 11%, transparent) 0 1.4px, transparent 1.9px);
+  --pw-marker: linear-gradient(transparent 58%, color-mix(in oklab, var(--chart-2) 50%, transparent) 58% 90%, transparent 90%);
+  --pw-reveal: misprint-club-reveal;
+}
+
+[data-theme='misprint-club'] [data-slot='theme-art'] {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  pointer-events: none;
+}
+
+[data-theme='misprint-club'] [data-slot='theme-art']::before,
+[data-theme='misprint-club'] [data-slot='theme-art']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  mask: var(--pw-linework) center / contain no-repeat;
+  background: var(--pw-paint);
+}
+
+[data-theme='misprint-club'] [data-slot='theme-art']::after {
+  mask-image: var(--pw-inlay);
+  background: var(--pw-glint);
+}
+
+[data-theme='misprint-club'] [data-slot='theme-art']::after {
+  mix-blend-mode: multiply;
+}
+
+[data-theme='misprint-club'].dark [data-slot='theme-art']::after {
+  mix-blend-mode: screen;
+}
+
+[data-theme='misprint-club'] [data-sidebar='sidebar'],
+[data-theme='misprint-club'] [data-slot='sidebar-inset'] > header {
+  background-image: var(--pw-pattern);
+  border-color: var(--pw-edge);
+}
+
+[data-theme='misprint-club'] [data-slot='page-header'] h1,
+[data-theme='misprint-club'] [data-slot='card-title'] {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+[data-theme='misprint-club'] [data-slot='card'] {
+  border: 2px solid var(--foreground);
+  border-radius: 0;
+  box-shadow: 5px 5px 0 var(--pw-edge);
+  background-image: linear-gradient(115deg, var(--card) 84%, transparent 84%), radial-gradient(circle, var(--pw-wash) 0 1.5px, transparent 2px);
+  background-size: auto, 8px 8px;
+}
+
+[data-theme='misprint-club'] [data-sidebar='menu-button'][data-active='true'],
+[data-theme='misprint-club'] [data-sidebar='menu-sub-button'][data-active='true'],
+[data-theme='misprint-club'] [data-slot='tabs-trigger'][data-state='active'],
+[data-theme='misprint-club'] [data-slot='table-row'][data-state='selected'] > td:first-child {
+  background-image: var(--pw-marker);
+  color: var(--foreground);
+}
+
+[data-theme='misprint-club'] [data-slot='table-head'] {
+  background-image: var(--pw-pattern);
+  border-bottom: 1px solid var(--pw-edge);
+}
+
+[data-theme='misprint-club'] [data-slot='button'][data-variant='default'] {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+[data-theme='misprint-club'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 2px 4px var(--pw-wash));
+  background-color: color-mix(in oklab, var(--primary) 94%, var(--primary-foreground));
+}
+
+[data-theme='misprint-club'] [data-slot='button'][data-variant='destructive'] {
+  color: var(--destructive-foreground);
+  background-color: var(--destructive);
+}
+
+[data-theme='misprint-club'] :is([data-sidebar='sidebar'], [data-slot='sidebar-inset'] > header, [data-slot='table-head']) {
+  background-size: 9px 9px;
+}
+
+[data-theme='misprint-club'] [data-slot='page-header'] h1 {
+  text-shadow: 0.035em 0.035em 0 var(--pw-edge);
+}
+
+[data-theme='misprint-club'] [data-slot='button'][data-variant] {
+  border: 2px solid var(--foreground);
+  border-radius: 0;
+  box-shadow: 3px 3px 0 var(--foreground);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+[data-theme='misprint-club'] [data-slot='button'][data-variant='default']:is(:hover, :focus-visible) {
+  filter: none;
+  box-shadow: 3px 3px 0 var(--pw-edge);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme='misprint-club'] [data-slot='theme-art']::after {
+    animation: var(--pw-reveal) 1.8s ease-out;
+  }
+}
+
+@keyframes misprint-club-reveal {
+  from { opacity: 0; transform: translate(-5%, 6%); }
+  60% { opacity: 1; }
+}

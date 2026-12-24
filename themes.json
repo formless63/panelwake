@@ -9,5 +9,10 @@
   { "name": "Abyssal Deco", "slug": "abyssal-deco" },
   { "name": "Phase Chamber", "slug": "phase-chamber" },
   { "name": "Shrine Circuit", "slug": "shrine-circuit" },
-  { "name": "Iron Uplink", "slug": "iron-uplink" }
+  { "name": "Iron Uplink", "slug": "iron-uplink" },
+  { "name": "Kiln Almanac", "slug": "kiln-almanac" },
+  { "name": "Wardian Garden", "slug": "wardian-garden" },
+  { "name": "Lantern Alley", "slug": "lantern-alley" },
+  { "name": "Misprint Club", "slug": "misprint-club" },
+  { "name": "Inkstone Ridge", "slug": "inkstone-ridge" }
 ]

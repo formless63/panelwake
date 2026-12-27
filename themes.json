@@ -14,5 +14,8 @@
   { "name": "Wardian Garden", "slug": "wardian-garden" },
   { "name": "Lantern Alley", "slug": "lantern-alley" },
   { "name": "Misprint Club", "slug": "misprint-club" },
-  { "name": "Inkstone Ridge", "slug": "inkstone-ridge" }
+  { "name": "Inkstone Ridge", "slug": "inkstone-ridge" },
+  { "name": "Summit Express", "slug": "summit-express" },
+  { "name": "Velvet Cut", "slug": "velvet-cut" },
+  { "name": "Jelly Reef", "slug": "jelly-reef" }
 ]

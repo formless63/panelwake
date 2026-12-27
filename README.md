@@ -1,10 +1,10 @@
 # Panelwake
 
-Eleven illustrated CSS themes for dashboards and tools. Each has a light and dark palette, distinct panel shapes, control states and animated artwork. The stylesheets use system fonts and embedded SVG, work offline and respect reduced motion.
+Sixteen illustrated CSS themes for dashboards and tools. Each has a light and dark palette, distinct panel shapes, control states and animated artwork. The stylesheets use system fonts and embedded SVG, work offline and respect reduced motion.
 
 **Live gallery** · Open the website in this repository’s **About** section. Choose **Examples** to see the selected theme on a full page.
 
-[Use a theme](#use-a-theme) · [Browse all 11](#theme-index) · [Build and verify](#build-and-verify)
+[Use a theme](#use-a-theme) · [Browse all 16](#theme-index) · [Build and verify](#build-and-verify)
 
 ![The Phase Chamber gallery in dark mode, with a floating cube between folded planes, a sample chart and palette swatches](screenshots/gallery.png)
 
@@ -104,6 +104,11 @@ Add `#phase-chamber` to the gallery URL to open that theme in dark mode, or `?mo
 | Phase Chamber (`#phase-chamber`) | Floating cube and folded planes | [Full](full/phase-chamber.css) | [Editor](tweakcn/phase-chamber.css) |
 | Shrine Circuit (`#shrine-circuit`) | Copper petals and blue circuits | [Full](full/shrine-circuit.css) | [Editor](tweakcn/shrine-circuit.css) |
 | Iron Uplink (`#iron-uplink`) | Tracking dish and satellite | [Full](full/iron-uplink.css) | [Editor](tweakcn/iron-uplink.css) |
+| Kiln Almanac (`#kiln-almanac`) | Glazed amphora in a ring of firing marks and moon phases | [Full](full/kiln-almanac.css) | [Editor](tweakcn/kiln-almanac.css) |
+| Wardian Garden (`#wardian-garden`) | Ferns outgrowing a glass case | [Full](full/wardian-garden.css) | [Editor](tweakcn/wardian-garden.css) |
+| Lantern Alley (`#lantern-alley`) | Paper lanterns strung above night-market roofs | [Full](full/lantern-alley.css) | [Editor](tweakcn/lantern-alley.css) |
+| Misprint Club (`#misprint-club`) | Two-color print proof with a halftone sun out of register | [Full](full/misprint-club.css) | [Editor](tweakcn/misprint-club.css) |
+| Inkstone Ridge (`#inkstone-ridge`) | Ink-wash ridges, a vermilion sun and a seal | [Full](full/inkstone-ridge.css) | [Editor](tweakcn/inkstone-ridge.css) |
 
 ## Build and verify
 

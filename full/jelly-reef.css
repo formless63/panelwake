@@ -110,16 +110,16 @@
       %3ClinearGradient id='mint' x2='0' y2='1'%3E%3Cstop stop-color='%2395fff9'/%3E%3Cstop offset='.42' stop-color='%2314d9cc'/%3E%3Cstop offset='1' stop-color='%23016cac'/%3E%3C/linearGradient%3E\
       %3ClinearGradient id='rose' x2='.3' y2='1'%3E%3Cstop stop-color='%23ffc0cb'/%3E%3Cstop offset='.35' stop-color='%23ff65ae'/%3E%3Cstop offset='1' stop-color='%23972dbf'/%3E%3C/linearGradient%3E\
       %3Cg id='antler' fill='none' stroke-linecap='round'%3E\
-        %3Cpath stroke='url(%23rose)' stroke-width='10' d='M0 0Q4 -22 -7 -47T-12 -86M-4 -37Q-28 -38 -29 -60M-10 -58Q8 -58 10 -78M1 -20Q30 -30 24 -59M23 -39Q41 -45 39 -61'/%3E\
+        %3Cpath stroke='url%28%23rose%29' stroke-width='10' d='M0 0Q4 -22 -7 -47T-12 -86M-4 -37Q-28 -38 -29 -60M-10 -58Q8 -58 10 -78M1 -20Q30 -30 24 -59M23 -39Q41 -45 39 -61'/%3E\
         %3Cpath stroke='%23ffccf7' stroke-width='2' d='M-15 -73L-15 -82M-30 -58Q-30 -52 -26 -49M7 -75L5 -68M23 -57V-50M37 -59L36 -54'/%3E\
       %3C/g%3E\
-      %3Cpath id='frond' fill='url(%23mint)' d='M0 0C-40 -20 14 -64 -11 -99C30 -84 -1 -37 10 -26Q17 -14 0 0'/%3E\
+      %3Cpath id='frond' fill='url%28%23mint%29' d='M0 0C-40 -20 14 -64 -11 -99C30 -84 -1 -37 10 -26Q17 -14 0 0'/%3E\
       %3Cg id='fan'%3E%3Cuse href='%23frond' transform='rotate(-38) scale(.9)'/%3E%3Cuse href='%23frond' transform='rotate(-12) scale(1.2)'/%3E%3Cuse href='%23frond' transform='rotate(29) scale(.8)'/%3E%3C/g%3E\
       %3CradialGradient id='air' cx='.45' cy='.45' r='.57'%3E%3Cstop stop-color='%239ff' stop-opacity='0'/%3E%3Cstop offset='.72' stop-color='%2365e5ff' stop-opacity='.15'/%3E%3Cstop offset='1' stop-color='%23f4ccff' stop-opacity='.85'/%3E%3C/radialGradient%3E\
-      %3Cg id='bubble'%3E%3Ccircle r='10' fill='url(%23air)' stroke='%23deffff' stroke-width='.6'/%3E%3Cpath d='M-7 -3Q-6 -6 -3 -7M3 7L5 6' fill='none' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/g%3E\
+      %3Cg id='bubble'%3E%3Ccircle r='10' fill='url%28%23air%29' stroke='%23deffff' stroke-width='.6'/%3E%3Cpath d='M-7 -3Q-6 -6 -3 -7M3 7L5 6' fill='none' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/g%3E\
       %3Cpath id='star' d='M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10' fill='%23fffdca'/%3E\
     %3C/defs%3E\
-    %3Cpath fill='url(%23beam)' d='M125 0H161L22 189H-47ZM182 0H196L95 206H53ZM216 0H265L238 210H129ZM333 0H352L443 165H396Z'/%3E\
+    %3Cpath fill='url%28%23beam%29' d='M125 0H161L22 189H-47ZM182 0H196L95 206H53ZM216 0H265L238 210H129ZM333 0H352L443 165H396Z'/%3E\
     %3Cpath fill='%234b429f' opacity='.45' d='M0 105Q40 112 57 155T158 197Q194 192 214 240H0ZM480 92Q433 96 418 154Q404 193 334 198Q292 202 285 240H480Z'/%3E\
     %3Cuse href='%23fan' transform='translate(59 224) rotate(-9)'/%3E%3Cuse href='%23antler' transform='translate(36 229) rotate(11)'/%3E\
     %3Cuse href='%23antler' transform='translate(438 213) rotate(-8) scale(-1.24 1.24)'/%3E%3Cuse href='%23fan' transform='translate(461 235) rotate(9) scale(.83)'/%3E\
@@ -141,15 +141,15 @@
     %3C/defs%3E\
     %3Cg transform='rotate(-6 240 104)' stroke-linecap='round'%3E\
       %3Cellipse cx='240' cy='102' rx='61' ry='18' fill='%239333bd' stroke='%23ee91ff' stroke-width='3'/%3E\
-      %3Cg fill='none' stroke='url(%23ribbon)'%3E\
+      %3Cg fill='none' stroke='url%28%23ribbon%29'%3E\
         %3Cpath stroke-width='2' d='M203 107C201 132 157 126 196 161S173 203 180 187Q184 180 189 187M280 99C286 131 327 137 293 156S284 195 299 185Q304 179 297 178M226 104C190 131 238 142 210 180T229 210M254 106Q269 124 249 156T273 206'/%3E\
         %3Cpath stroke-width='9' d='M234 104C245 121 206 126 229 149S216 182 237 193M261 106C253 132 291 124 269 158Q255 176 272 185'/%3E\
         %3Cpath stroke-width='5' d='M216 108C221 131 183 129 210 155Q221 166 207 172M273 114C282 128 303 131 284 145Q272 154 284 161'/%3E\
       %3C/g%3E\
-      %3Cpath d='M231 119C195 153 265 160 232 181C214 193 250 200 232 216C267 200 228 188 251 177C275 166 222 146 257 120Z' fill='url(%23ribbon)'/%3E\
+      %3Cpath d='M231 119C195 153 265 160 232 181C214 193 250 200 232 216C267 200 228 188 251 177C275 166 222 146 257 120Z' fill='url%28%23ribbon%29'/%3E\
       %3Cpath d='M204 111C199 147 252 121 237 155S253 177 247 189M268 104C272 136 236 131 251 151S275 169 256 192' fill='none' stroke='%23fff1f6' stroke-width='1.7'/%3E\
-      %3Cpath d='M184 96Q180 125 201 118Q210 139 227 126Q242 144 258 126Q279 134 282 115Q304 115 295 93Z' fill='url(%23frill)' stroke='%23ffb1ec' stroke-width='2'/%3E\
-      %3Cpath d='M173 97C165 63 191 22 240 22C289 22 314 60 307 98Q304 115 286 105Q278 121 262 110Q241 126 219 110Q201 122 194 106Q178 116 173 97Z' fill='url(%23bell)' stroke='%23ffe8f8' stroke-width='2.4'/%3E\
+      %3Cpath d='M184 96Q180 125 201 118Q210 139 227 126Q242 144 258 126Q279 134 282 115Q304 115 295 93Z' fill='url%28%23frill%29' stroke='%23ffb1ec' stroke-width='2'/%3E\
+      %3Cpath d='M173 97C165 63 191 22 240 22C289 22 314 60 307 98Q304 115 286 105Q278 121 262 110Q241 126 219 110Q201 122 194 106Q178 116 173 97Z' fill='url%28%23bell%29' stroke='%23ffe8f8' stroke-width='2.4'/%3E\
       %3Cpath d='M193 104Q183 48 231 25M219 109Q200 57 237 24M262 110Q278 59 246 24M285 105Q297 52 253 25' stroke='%23fff' stroke-opacity='.27' stroke-width='2' fill='none'/%3E\
       %3Cpath d='M185 64Q194 43 215 37' stroke='%23fff8fa' stroke-width='7' fill='none'/%3E\
       %3Cg fill='%23fff1fa'%3E%3Ccircle cx='226' cy='34' r='3'/%3E%3Cellipse cx='266' cy='44' rx='5' ry='4'/%3E%3Ccircle cx='277' cy='51' r='3'/%3E%3Ccircle cx='260' cy='53' r='2'/%3E%3Ccircle cx='184' cy='76' r='2'/%3E%3C/g%3E\
@@ -176,12 +176,12 @@
       %3C/g%3E\
     %3C/defs%3E\
     %3Cg transform='translate(111 116) rotate(15) scale(1.13)' stroke-linecap='round'%3E\
-      %3Cuse href='%23pup' fill='url(%23aqua)' color='%2379fff2'/%3E\
+      %3Cuse href='%23pup' fill='url%28%23aqua%29' color='%2379fff2'/%3E\
       %3Cpath d='M-16 -12Q-13 -18 -9 -12M9 -12Q13 -18 16 -12' stroke='%23261957' stroke-width='2.5' fill='none'/%3E\
       %3Cpath d='M-4 -10H4Q4 0 0 -1Q-4 0 -4 -10' fill='%2344155e'/%3E\
     %3C/g%3E\
     %3Cg transform='translate(358 88) rotate(-17) scale(.91)'%3E\
-      %3Cuse href='%23pup' fill='url(%23lilac)' color='%23efcdff'/%3E\
+      %3Cuse href='%23pup' fill='url%28%23lilac%29' color='%23efcdff'/%3E\
       %3Cg fill='%2334125b'%3E%3Cellipse cx='-13' cy='-12' rx='3' ry='4'/%3E%3Cellipse cx='13' cy='-12' rx='3' ry='4'/%3E%3Cellipse cy='-7' rx='2.8' ry='4'/%3E%3C/g%3E\
     %3C/g%3E\
     %3C/svg%3E");

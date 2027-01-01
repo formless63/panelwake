@@ -1,10 +1,10 @@
 # Panelwake
 
-Nineteen illustrated CSS themes for dashboards and tools. Each has a light and dark palette, distinct panel shapes, control states and animated artwork. The stylesheets use system fonts and embedded SVG, work offline and respect reduced motion.
+Twenty illustrated CSS themes for dashboards and tools. Each has a light and dark palette, distinct panel shapes, control states and animated artwork. The stylesheets use system fonts and embedded SVG, work offline and respect reduced motion.
 
 **Live gallery** · Open the website in this repository’s **About** section. Choose **Examples** to see the selected theme on a full page.
 
-[Use a theme](#use-a-theme) · [Browse all 19](#theme-index) · [Build and verify](#build-and-verify)
+[Use a theme](#use-a-theme) · [Browse all 20](#theme-index) · [Build and verify](#build-and-verify)
 
 ![The Phase Chamber gallery in dark mode, with a floating cube between folded planes, a sample chart and palette swatches](screenshots/gallery.png)
 
@@ -112,6 +112,7 @@ Add `#phase-chamber` to the gallery URL to open that theme in dark mode, or `?mo
 | Summit Express (`#summit-express`) | Red aerial tram above woodcut mountain peaks | [Full](full/summit-express.css) | [Editor](tweakcn/summit-express.css) |
 | Velvet Cut (`#velvet-cut`) | Spinning record and a brass tonearm | [Full](full/velvet-cut.css) | [Editor](tweakcn/velvet-cut.css) |
 | Jelly Reef (`#jelly-reef`) | Translucent jellyfish drifting over a coral reef | [Full](full/jelly-reef.css) | [Editor](tweakcn/jelly-reef.css) |
+| Salt City Orange (`#salt-city-orange`) | Orange maples and gabled houses on a commons below navy hills | [Full](full/salt-city-orange.css) | [Editor](tweakcn/salt-city-orange.css) |
 
 ## Build and verify
 

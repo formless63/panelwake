@@ -53,7 +53,7 @@ nav a[aria-current], #ranges [aria-pressed=true] {
   font: 600 11px/1.4 var(--font-mono); letter-spacing: .09em;
   text-transform: uppercase; color: var(--muted-foreground); overflow-wrap: anywhere;
 }
-#workspace { color: var(--primary) }
+#workspace { color: var(--primary-ink, var(--primary)) }
 #ranges { background: var(--muted); border-radius: var(--radius); padding: 4px; gap: 4px }
 #ranges button { font-size: 13px; border-color: transparent; background-color: transparent; min-height: 34px; padding: 5px 12px }
 #ranges button[aria-pressed=true] { background-color: var(--card) }
@@ -80,7 +80,7 @@ nav a[aria-current], #ranges [aria-pressed=true] {
 .legend #comparison::before { border-bottom: 2px dashed var(--chart-2-ink) }
 .count { font: 600 12px var(--font-mono); background: var(--muted); color: var(--muted-foreground); padding: 5px 9px; border-radius: 2em; white-space: nowrap }
 .art { width: 100%; max-width: 440px; margin: auto; background: radial-gradient(ellipse, color-mix(in oklab,var(--primary) 12%,transparent), transparent 70%) }
-.link { color: var(--primary); font-size: 14px }
+.link { color: var(--primary-ink, var(--primary)); font-size: 14px }
 .link:hover, footer a:hover { text-decoration: underline; text-underline-offset: 4px }
 #distribution, .progress, .swatches { display: flex; gap: 3px; overflow: hidden; border-radius: var(--radius); height: 10px; background-color: var(--muted) }
 #summary { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 12px }

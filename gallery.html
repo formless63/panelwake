@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <meta name="description" content="Explore nineteen original interface themes. Preview light and dark palettes, then copy or download CSS and tweakcn settings.">
+  <meta name="description" content="Explore twenty original interface themes. Preview light and dark palettes, then copy or download CSS and tweakcn settings.">
   <title>Panelwake — Theme gallery</title>
   <style>
     * { box-sizing: border-box }
@@ -75,7 +75,7 @@
       position: relative; isolation: isolate; background-color: var(--background);
     }
     .toolbar > div { position: relative }
-    #examples { color: var(--primary); text-decoration: none; border-color: currentColor }
+    #examples { color: var(--primary-ink, var(--primary)); text-decoration: none; border-color: currentColor }
     .foot a { color: inherit; text-underline-offset: 3px }
     #position { font: 600 13px var(--font-mono); color: var(--muted-foreground); min-width: 7ch; text-align: center }
     .workspace { margin: auto; max-width: 1520px; padding: 0 var(--gutter) 22px }
@@ -84,7 +84,7 @@
       align-items: center; gap: 12px; padding: clamp(24px,4.8vh,64px) 0;
       container-type: inline-size;
     }
-    .kicker { color: var(--primary); display: flex; gap: 10px; align-items: center }
+    .kicker { color: var(--primary-ink, var(--primary)); display: flex; gap: 10px; align-items: center }
     .kicker::before { content: ''; width: 26px; height: 2px; background-color: currentColor }
     .hero h1 {
       font-size: clamp(38px, 7.3cqw, 102px); font-weight: 680;
@@ -92,7 +92,7 @@
       white-space: nowrap;
     }
     .hero h1 span { display: block }
-    .hero h1 span + span { color: var(--primary) }
+    .hero h1 span + span { color: var(--primary-ink, var(--primary)) }
     .hero-actions { flex-wrap: wrap }
     #open-code { min-height: 46px; padding: 10px 19px }
     .viewport {
